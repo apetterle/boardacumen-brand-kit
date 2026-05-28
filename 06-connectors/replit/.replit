@@ -1,0 +1,4 @@
+# Replit config stub for BoardAcumen
+run = "echo 'See replit-agent-prompt.md and tokens/ to scaffold the BoardAcumen app.'"
+[nix]
+channel = "stable-24_05"

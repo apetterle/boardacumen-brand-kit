@@ -1,0 +1,30 @@
+{
+  "spec": "heygen-brand-kit/1.0",
+  "brand": "BoardAcumen",
+  "colors": {
+    "primary": "#12397C",
+    "secondary": "#25B5C0",
+    "accent": "#4ED2E0",
+    "captionBg": "#0B1B32",
+    "captionText": "#FFFFFF"
+  },
+  "fonts": {
+    "heading": "Cormorant Garamond",
+    "body": "Source Sans 3"
+  },
+  "logo": {
+    "primary": "assets/horizontal.png",
+    "mark": "assets/mark.png",
+    "onDark": "assets/mono-white.png"
+  },
+  "lowerThird": "assets/lower-third.png",
+  "intro": "assets/title-card.png",
+  "outro": "assets/end-card.png",
+  "captionStyle": {
+    "font": "Source Sans 3",
+    "maxLines": 2,
+    "maxCharsPerLine": 32,
+    "heightPct": 4,
+    "panel": "rounded-dark"
+  }
+}

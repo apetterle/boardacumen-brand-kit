@@ -1,0 +1,118 @@
+{
+  "templateName": "BoardAcumen Gamma Template: Apresentação 16:9",
+  "generatedAt": "2026-05-05T18:37:02+00:00",
+  "gammaFormat": "presentation",
+  "dimensions": "16x9",
+  "language": "pt-BR",
+  "recommendedLength": "10 slides",
+  "exportRecommendation": "pptx",
+  "brand": {
+    "name": "BoardAcumen",
+    "tagline": "Board Intelligence",
+    "metaphor": "discernimento",
+    "positioning": "BoardAcumen é uma marca de inteligência para conselhos que reúne julgamento mais nítido, estrutura elegante e maturidade de governança em um sistema refinado de sinais.",
+    "audience": "Membros de conselho, advisors executivos, consultores de governança e profissionais de avaliação de liderança.",
+    "tone": [
+      "composta",
+      "elevada",
+      "incisiva"
+    ],
+    "personality": [
+      "Refinada",
+      "Serena",
+      "Seletiva",
+      "Inteligente"
+    ]
+  },
+  "assets": {
+    "cover16x9": "../../_brand-covers-16x9/boardacumen-cover-16x9.png",
+    "logo": "../../02-identity/logo/horizontal.svg",
+    "primaryLogo": "../../02-identity/logo/primary.svg",
+    "mark": "../../02-identity/logo/mark.svg",
+    "brandBook": "../../05-guidelines/brand-book.html",
+    "usage": "Preservar os logos exatamente; usar logo apenas em capa, encerramento e divisores de alto valor."
+  },
+  "theme": {
+    "colors": {
+      "primary": "#12397C",
+      "secondary": "#25B5C0",
+      "accent1": "#4ED2E0",
+      "accent2": "#0C244A",
+      "background": "#F8FBFD",
+      "surface": "#E9F1F4",
+      "text": "#101A27"
+    },
+    "typography": {
+      "display": "Cormorant Garamond",
+      "body": "Source Sans 3",
+      "mono": "IBM Plex Mono"
+    },
+    "shapeLanguage": [
+      "Ribbons dobrados",
+      "Planos verticais",
+      "Cortes internos afilados",
+      "Linhas finas"
+    ],
+    "imagery": {
+      "style": "Composição executiva editorial, abstrata e fria, com planos dobrados, alto contraste tipográfico e baixa poluição visual.",
+      "treatments": [
+        "Muito espaço em branco",
+        "Acentos cyan seletivos",
+        "Fundos navy estruturais"
+      ],
+      "avoid": [
+        "Montagens corporativas genéricas",
+        "Gradientes quentes pesados",
+        "Ilustrações fofas",
+        "Dashboards carregados"
+      ]
+    },
+    "motion": [
+      "Transições suaves e contidas",
+      "Revelar tipografia antes dos gráficos",
+      "Preferir dissolve/reveal a movimentos energéticos"
+    ]
+  },
+  "contentTemplates": [
+    {
+      "name": "Capa",
+      "purpose": "Abrir com marca, tagline e atmosfera BoardAcumen."
+    },
+    {
+      "name": "Divisor",
+      "purpose": "Criar transição editorial de seção."
+    },
+    {
+      "name": "Agenda",
+      "purpose": "Mostrar capítulos executivos."
+    },
+    {
+      "name": "Tese executiva",
+      "purpose": "Apresentar uma ideia decisiva em grande escala."
+    },
+    {
+      "name": "Problema",
+      "purpose": "Explicar a tensão central sem excesso de bullets."
+    },
+    {
+      "name": "Comparação",
+      "purpose": "Contrastar diagnóstico comum e inteligência BoardAcumen."
+    },
+    {
+      "name": "Modelo/métrica",
+      "purpose": "Estruturar três sinais de maturidade."
+    },
+    {
+      "name": "Citação/prova",
+      "purpose": "Dar evidência qualitativa com atribuição."
+    },
+    {
+      "name": "Aplicação",
+      "purpose": "Mostrar uso em reunião, relatório ou framework."
+    },
+    {
+      "name": "Encerramento",
+      "purpose": "Fechar com CTA e próximo passo."
+    }
+  ]
+}

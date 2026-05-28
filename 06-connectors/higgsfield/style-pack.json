@@ -1,0 +1,46 @@
+{
+  "spec": "higgsfield-style-pack/1.0",
+  "brand": "BoardAcumen",
+  "palette": [
+    "#12397C",
+    "#25B5C0",
+    "#4ED2E0",
+    "#0C244A",
+    "#F8FBFD",
+    "#E9F1F4",
+    "#D0DEE4",
+    "#A1B3BE",
+    "#71838F",
+    "#4B5B69",
+    "#243340",
+    "#101A27"
+  ],
+  "primary": "#12397C",
+  "mood": [
+    "Refined",
+    "Poised",
+    "Selective",
+    "Intelligent"
+  ],
+  "imageryStyle": "Editorial executive portraiture and abstract folded-light compositions with restrained cool tonality.",
+  "treatments": [
+    "High white space",
+    "Fine rules",
+    "Selective cyan accents"
+  ],
+  "avoid": [
+    "Busy enterprise stock montages",
+    "Heavy orange gradients",
+    "Cute illustration styles"
+  ],
+  "motionPrinciples": [
+    "Use graceful layered transitions with minimal travel.",
+    "Let typography lead before graphics enter.",
+    "Prefer dissolve and reveal over energetic sweeps."
+  ],
+  "aspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ]
+}

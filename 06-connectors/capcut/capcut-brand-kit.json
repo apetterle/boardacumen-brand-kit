@@ -1,0 +1,28 @@
+{
+  "spec": "capcut-brand-kit/1.0",
+  "brand": "BoardAcumen",
+  "colors": {
+    "primary": "#12397C",
+    "secondary": "#25B5C0",
+    "accents": [
+      "#4ED2E0",
+      "#0C244A"
+    ]
+  },
+  "fonts": {
+    "title": "Cormorant Garamond",
+    "body": "Source Sans 3"
+  },
+  "assets": {
+    "intro": "assets/title-card.png",
+    "outro": "assets/end-card.png",
+    "lowerThird": "assets/lower-third.png",
+    "logo": "assets/mark.png"
+  },
+  "captionStyle": {
+    "font": "Source Sans 3",
+    "maxLines": 2,
+    "maxCharsPerLine": 32,
+    "heightPct": 4
+  }
+}

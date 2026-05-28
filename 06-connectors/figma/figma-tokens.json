@@ -1,0 +1,215 @@
+{
+  "$description": "BoardAcumen design tokens — W3C / Tokens Studio format for the Figma Tokens plugin.",
+  "color": {
+    "brand": {
+      "primary": {
+        "$value": "#12397C",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "#25B5C0",
+        "$type": "color"
+      },
+      "accent-1": {
+        "$value": "#4ED2E0",
+        "$type": "color"
+      },
+      "accent-2": {
+        "$value": "#0C244A",
+        "$type": "color"
+      }
+    },
+    "neutral": {
+      "neutral-0": {
+        "$value": "#F8FBFD",
+        "$type": "color"
+      },
+      "neutral-1": {
+        "$value": "#E9F1F4",
+        "$type": "color"
+      },
+      "neutral-2": {
+        "$value": "#D0DEE4",
+        "$type": "color"
+      },
+      "neutral-3": {
+        "$value": "#A1B3BE",
+        "$type": "color"
+      },
+      "neutral-4": {
+        "$value": "#71838F",
+        "$type": "color"
+      },
+      "neutral-5": {
+        "$value": "#4B5B69",
+        "$type": "color"
+      },
+      "neutral-6": {
+        "$value": "#243340",
+        "$type": "color"
+      },
+      "neutral-7": {
+        "$value": "#101A27",
+        "$type": "color"
+      }
+    },
+    "semantic": {
+      "success": {
+        "$value": "#267C73",
+        "$type": "color"
+      },
+      "warning": {
+        "$value": "#D89A2E",
+        "$type": "color"
+      },
+      "error": {
+        "$value": "#C64E4E",
+        "$type": "color"
+      },
+      "info": {
+        "$value": "#1E60A7",
+        "$type": "color"
+      }
+    }
+  },
+  "fontFamily": {
+    "display": {
+      "$value": "Cormorant Garamond",
+      "$type": "fontFamily"
+    },
+    "body": {
+      "$value": "Source Sans 3",
+      "$type": "fontFamily"
+    },
+    "mono": {
+      "$value": "IBM Plex Mono",
+      "$type": "fontFamily"
+    }
+  },
+  "fontSize": {
+    "xs": {
+      "$value": "0.563rem",
+      "$type": "dimension"
+    },
+    "sm": {
+      "$value": "0.75rem",
+      "$type": "dimension"
+    },
+    "base": {
+      "$value": "1.0rem",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "1.333rem",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "1.777rem",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "2.369rem",
+      "$type": "dimension"
+    },
+    "2xl": {
+      "$value": "3.157rem",
+      "$type": "dimension"
+    },
+    "3xl": {
+      "$value": "4.209rem",
+      "$type": "dimension"
+    },
+    "4xl": {
+      "$value": "5.61rem",
+      "$type": "dimension"
+    },
+    "5xl": {
+      "$value": "7.478rem",
+      "$type": "dimension"
+    },
+    "6xl": {
+      "$value": "9.969rem",
+      "$type": "dimension"
+    },
+    "display": {
+      "$value": "13.288rem",
+      "$type": "dimension"
+    }
+  },
+  "spacing": {
+    "0": {
+      "$value": "0px",
+      "$type": "dimension"
+    },
+    "1": {
+      "$value": "4px",
+      "$type": "dimension"
+    },
+    "2": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "3": {
+      "$value": "12px",
+      "$type": "dimension"
+    },
+    "4": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "5": {
+      "$value": "20px",
+      "$type": "dimension"
+    },
+    "6": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": "32px",
+      "$type": "dimension"
+    },
+    "10": {
+      "$value": "40px",
+      "$type": "dimension"
+    },
+    "12": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "16": {
+      "$value": "64px",
+      "$type": "dimension"
+    },
+    "24": {
+      "$value": "96px",
+      "$type": "dimension"
+    },
+    "32": {
+      "$value": "128px",
+      "$type": "dimension"
+    }
+  },
+  "borderRadius": {
+    "none": {
+      "$value": "0",
+      "$type": "borderRadius"
+    },
+    "sm": {
+      "$value": "4px",
+      "$type": "borderRadius"
+    },
+    "md": {
+      "$value": "8px",
+      "$type": "borderRadius"
+    },
+    "lg": {
+      "$value": "18px",
+      "$type": "borderRadius"
+    },
+    "full": {
+      "$value": "9999px",
+      "$type": "borderRadius"
+    }
+  }
+}

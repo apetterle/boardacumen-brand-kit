@@ -1,0 +1,185 @@
+{
+  "templateName": "BoardAcumen Gamma Template: social 1x1",
+  "generatedAt": "2026-04-24T13:13:47+00:00",
+  "gammaFormat": "social",
+  "dimensions": "1x1",
+  "recommendedLength": "5 to 8 social cards",
+  "exportRecommendation": "Gamma URL, then PNG export from Gamma if needed",
+  "brand": {
+    "name": "BoardAcumen",
+    "tagline": "Board Intelligence",
+    "metaphor": "discernment",
+    "positioning": "BoardAcumen is the board intelligence brand that brings sharper judgment, elegant structure, and governance maturity into one refined signal system.",
+    "audience": "Board members, executive advisors, governance consultants, and leadership assessment professionals.",
+    "tone": [
+      "composed",
+      "elevated",
+      "incisive"
+    ],
+    "personality": [
+      "Refined",
+      "Poised",
+      "Selective",
+      "Intelligent"
+    ]
+  },
+  "assets": {
+    "logo": "../../02-identity/logo/horizontal.svg",
+    "mark": "../../02-identity/logo/mark.svg",
+    "brandBook": "../../05-guidelines/brand-book.html",
+    "coverTemplates": {
+      "folder": "../assets/covers/social-square/",
+      "format": "1:1 social",
+      "languages": [
+        "pt",
+        "en"
+      ],
+      "recommendedDefault": {
+        "pt": "../assets/covers/social-square/gamma-cover-pt-horizontal.png",
+        "en": "../assets/covers/social-square/gamma-cover-en-horizontal.png"
+      },
+      "logoVariants": {
+        "primary": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-primary.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-primary.png"
+        },
+        "horizontal": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-horizontal.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-horizontal.png"
+        },
+        "stacked": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-stacked.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-stacked.png"
+        },
+        "mark": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-mark.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-mark.png"
+        },
+        "favicon": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-favicon.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-favicon.png"
+        },
+        "social-avatar": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-social-avatar.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-social-avatar.png"
+        },
+        "inverse": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-inverse.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-inverse.png"
+        },
+        "mono-black": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-mono-black.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-mono-black.png"
+        },
+        "mono-white": {
+          "pt": "../assets/covers/social-square/gamma-cover-pt-mono-white.png",
+          "en": "../assets/covers/social-square/gamma-cover-en-mono-white.png"
+        }
+      },
+      "usage": "Use as opening, closing, or section-transition cover artwork. Preserve the selected logos exactly; do not redraw or substitute them."
+    }
+  },
+  "theme": {
+    "colors": {
+      "primary": "#12397C",
+      "secondary": "#25B5C0",
+      "accent1": "#4ED2E0",
+      "accent2": "#0C244A",
+      "background": "#F8FBFD",
+      "text": "#101A27"
+    },
+    "typography": {
+      "display": "Cormorant Garamond",
+      "body": "Source Sans 3",
+      "mono": "IBM Plex Mono"
+    },
+    "shapeLanguage": [
+      "Folded ribbons",
+      "Vertical sweeps",
+      "Tapered inner cuts"
+    ],
+    "imagery": {
+      "style": "Editorial executive portraiture and abstract folded-light compositions with restrained cool tonality.",
+      "treatments": [
+        "High white space",
+        "Fine rules",
+        "Selective cyan accents"
+      ],
+      "avoid": [
+        "Busy enterprise stock montages",
+        "Heavy orange gradients",
+        "Cute illustration styles"
+      ]
+    },
+    "motion": [
+      "Use graceful layered transitions with minimal travel.",
+      "Let typography lead before graphics enter.",
+      "Prefer dissolve and reveal over energetic sweeps."
+    ]
+  },
+  "contentTemplates": [
+    {
+      "name": "Hook",
+      "goal": "one sharp idea with strong brand motif"
+    },
+    {
+      "name": "Tension",
+      "goal": "the audience problem in plain language"
+    },
+    {
+      "name": "Insight",
+      "goal": "one useful reframing"
+    },
+    {
+      "name": "Framework",
+      "goal": "simple model or three-part idea"
+    },
+    {
+      "name": "Proof",
+      "goal": "quote, stat, or example"
+    },
+    {
+      "name": "CTA",
+      "goal": "clear save/share/comment/action prompt"
+    }
+  ],
+  "defaultStoryline": {
+    "opening": "Board intelligence with discernment.",
+    "tension": "Most assessment brands feel generic or academic.",
+    "method": "Bring sharper judgment into the boardroom.",
+    "pillars": [
+      {
+        "title": "Judgment clarity",
+        "headline": "Read board maturity with more precision",
+        "body": "BoardAcumen helps governance conversations move beyond generic scorecards toward sharper signals of readiness and discernment."
+      },
+      {
+        "title": "Refined evidence",
+        "headline": "Present intelligence the board will respect",
+        "body": "Turn observations, patterns, and assessments into materials with enough composure for executive review."
+      },
+      {
+        "title": "Governance maturity",
+        "headline": "See the signal beneath the noise",
+        "body": "Support high-stakes decisions with a system designed for subtlety, rigor, and boardroom trust."
+      }
+    ],
+    "proof": {
+      "quote": "BoardAcumen gave our board materials a level of clarity and polish that changed how the conversation landed in the room.",
+      "speaker": "Senior Governance Advisor",
+      "organization": "Board Advisory Practice"
+    },
+    "cta": {
+      "headline": "Bring sharper judgment into the boardroom.",
+      "subhead": "Use a brand and system built for discernment, readiness, and governance maturity.",
+      "button": "Schedule an advisory review"
+    }
+  },
+  "qualityRules": [
+    "Use one idea per slide.",
+    "Avoid dense bullet slides.",
+    "Do not place the logo on every slide.",
+    "Use brand colors only from this template.",
+    "Avoid generic AI, cybersecurity, or consultancy stock visuals."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "spec": "canva-brand-kit/1.0",
+  "brand": "BoardAcumen",
+  "colors": {
+    "palette": [
+      "#12397C",
+      "#25B5C0",
+      "#4ED2E0",
+      "#0C244A",
+      "#F8FBFD",
+      "#E9F1F4",
+      "#D0DEE4",
+      "#A1B3BE",
+      "#71838F",
+      "#4B5B69",
+      "#243340",
+      "#101A27"
+    ],
+    "primary": "#12397C",
+    "secondary": "#25B5C0",
+    "accents": [
+      "#4ED2E0",
+      "#0C244A"
+    ],
+    "text": "#101A27",
+    "background": "#F8FBFD"
+  },
+  "fonts": {
+    "heading": "Cormorant Garamond",
+    "body": "Source Sans 3",
+    "note": "All on Google Fonts; available in Canva's font picker."
+  },
+  "logos": [
+    "logos/primary.png",
+    "logos/horizontal.png",
+    "logos/mark.png",
+    "logos/mono-white.png"
+  ]
+}
