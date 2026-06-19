@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="HeyGen Video Overlays" description="Lower third, title cards, stats callout, chapter titles, and outro — at 1920×1080. Each slide is a separate overlay PNG to drop into HeyGen or any video editor." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>body,html{margin:0;padding:0;background:#111;}</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="../deck/deck-stage.js" width="1920" height="1080" hint-size="100%,100vh">
+
+  <!-- ══════════════════════════════════════
+       OVERLAY 1 — LOWER THIRD (Name + Title)
+       Export as PNG, transparent bg in video editor
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Lower Third" style="position:relative;width:100%;height:100%;background:linear-gradient(to bottom,rgba(10,20,40,0.3) 0%,rgba(5,12,24,0.7) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 80px 120px;box-sizing:border-box;">
+    <!-- Simulated presenter video background -->
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg,#1a2a3e 0%,#0d1826 100%);opacity:0.6;pointer-events:none;"></div>
+    <!-- Lower third element -->
+    <div style="position:relative;display:inline-flex;flex-direction:column;gap:0;max-width:680px;">
+      <!-- Teal accent bar -->
+      <div style="height:3px;background:linear-gradient(90deg,#25B5C0,#4ED2E0);width:100%;margin-bottom:0;"></div>
+      <div style="background:rgba(11,27,50,0.92);padding:18px 28px 18px;backdrop-filter:blur(8px);">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:28px;font-weight:600;color:#FFFFFF;line-height:1.2;">Dr. Andiara Petterle</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:16px;letter-spacing:0.08em;color:#4ED2E0;margin-top:5px;">Founder · Board Digital Acumen Research</div>
+      </div>
+    </div>
+    <!-- Logo bottom-right -->
+    <div style="position:absolute;bottom:80px;right:120px;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:28px;opacity:0.7;" />
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       OVERLAY 2 — FULL-SCREEN TITLE CARD
+       For section transitions inside video
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Full-Screen Title" style="position:relative;width:100%;height:100%;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 160px;box-sizing:border-box;overflow:hidden;">
+    <div style="position:absolute;top:-80px;right:-80px;width:480px;height:480px;border-radius:50%;background:rgba(37,181,192,0.09);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:-60px;left:-60px;width:320px;height:320px;border-radius:50%;background:rgba(78,210,224,0.08);pointer-events:none;"></div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:#4ED2E0;margin-bottom:28px;">Board Intelligence · Episode 12</div>
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:96px;font-weight:500;font-style:italic;line-height:1.08;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 28px;">The Six Competencies<br />Every Board Needs</h1>
+    <div style="width:64px;height:3px;background:linear-gradient(90deg,#25B5C0,#4ED2E0);margin-bottom:28px;"></div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:26px;font-weight:400;line-height:1.5;color:rgba(255,255,255,0.6);margin:0;max-width:800px;">A structured read on digital and AI governance maturity — with Dr. Andiara Petterle</p>
+    <div style="position:absolute;bottom:64px;left:0;right:0;display:flex;justify-content:center;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:32px;opacity:0.75;" />
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       OVERLAY 3 — CHAPTER TITLE
+       Appears mid-video to signal a new section
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Chapter Title" style="position:relative;width:100%;height:100%;background:linear-gradient(to bottom,rgba(10,20,40,0.1) 0%,rgba(5,12,24,0.85) 100%);display:flex;flex-direction:column;justify-content:center;padding:0 120px;box-sizing:border-box;">
+    <!-- Simulated video bg -->
+    <div style="position:absolute;inset:0;background:linear-gradient(135deg,#162840 0%,#0c1a2c 100%);opacity:0.75;pointer-events:none;"></div>
+    <div style="position:relative;">
+      <!-- Left accent bar -->
+      <div style="position:absolute;left:-24px;top:0;bottom:0;width:4px;background:linear-gradient(180deg,#25B5C0,#4ED2E0);border-radius:2px;"></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:#4ED2E0;margin-bottom:16px;">Chapter 03</div>
+      <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;font-weight:500;font-style:italic;line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 16px;">AI Oversight &amp; the Board</h2>
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:24px;color:rgba(255,255,255,0.55);margin:0;line-height:1.5;">Distinguishing capability from claim — and supervision from automation.</p>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       OVERLAY 4 — STATS CALLOUT
+       Pop-up statistics for emphasis mid-video
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Stats Callout" style="position:relative;width:100%;height:100%;background:linear-gradient(135deg,#162840 0%,#0c1a2c 100%);display:flex;align-items:center;justify-content:center;box-sizing:border-box;overflow:hidden;">
+    <!-- Simulated presenter half -->
+    <div style="position:absolute;left:0;top:0;width:900px;height:100%;background:rgba(11,27,50,0.4);display:flex;align-items:center;justify-content:center;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:0.1em;color:rgba(255,255,255,0.15);text-transform:uppercase;">[ presenter video ]</div>
+    </div>
+    <!-- Stats card -->
+    <div style="position:absolute;right:120px;top:50%;transform:translateY(-50%);background:rgba(18,57,124,0.92);border:1px solid rgba(37,181,192,0.3);border-radius:16px;padding:44px 52px;backdrop-filter:blur(12px);min-width:560px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.18em;text-transform:uppercase;color:#4ED2E0;margin-bottom:20px;">Research finding</div>
+      <div style="display:flex;align-items:flex-start;line-height:1;margin-bottom:20px;">
+        <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:112px;font-weight:500;color:#FFFFFF;line-height:0.9;letter-spacing:-0.04em;">82</span>
+        <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:500;color:#4ED2E0;margin-top:8px;">%</span>
+      </div>
+      <div style="width:56px;height:2px;background:#25B5C0;margin-bottom:20px;"></div>
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:22px;color:rgba(255,255,255,0.8);margin:0;line-height:1.5;">of directors acknowledge significant knowledge gaps in AI governance.</p>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;color:rgba(255,255,255,0.3);margin-top:16px;">Petterle Research · 2024</div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       OVERLAY 5 — OUTRO / CTA CARD
+       End of video — contact + next steps
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Outro / CTA" style="position:relative;width:100%;height:100%;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 160px;box-sizing:border-box;overflow:hidden;">
+    <div style="position:absolute;top:-100px;right:-100px;width:500px;height:500px;border-radius:50%;background:rgba(37,181,192,0.08);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:-80px;left:-80px;width:360px;height:360px;border-radius:50%;background:rgba(78,210,224,0.07);pointer-events:none;"></div>
+    <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:44px;opacity:0.88;margin-bottom:40px;" />
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;font-weight:500;font-style:italic;line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 20px;">Bring discernment<br />to the board table.</h2>
+    <div style="width:56px;height:2px;background:#25B5C0;margin:0 auto 28px;"></div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:24px;color:rgba(255,255,255,0.6);margin:0 0 48px;max-width:760px;line-height:1.5;">A measured, evidence-based read on governance readiness — ready in two weeks.</p>
+    <div style="display:flex;gap:60px;justify-content:center;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#4ED2E0;margin-bottom:8px;">Schedule a review</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:20px;color:#FFFFFF;">hello@boardacumen.com</div>
+      </div>
+      <div style="width:1px;background:rgba(255,255,255,0.15);"></div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:#4ED2E0;margin-bottom:8px;">Learn more</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:20px;color:#FFFFFF;">boardacumen.com</div>
+      </div>
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1920,&quot;height&quot;:1080}}"></script>
+</body>
+</html>

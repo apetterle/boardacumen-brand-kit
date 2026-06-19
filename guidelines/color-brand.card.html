@@ -1,0 +1,26 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Brand ramp" subtitle="Navy gravity, cyan as accent only" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-page); font-family: var(--font-body); }
+  .row { display: flex; gap: 12px; }
+  .sw { flex: 1; }
+  .chip { height: 64px; border-radius: var(--radius-md); border: 1px solid rgba(17,35,56,0.08); }
+  .name { font-family: var(--font-mono); font-size: 11px; color: var(--text-strong); margin-top: 8px; letter-spacing: 0.02em; }
+  .hex { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); text-transform: uppercase; }
+  .tag { font-size: 10px; color: var(--text-faint); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="chip" style="background:var(--ba-navy)"></div><div class="name">Navy</div><div class="hex">#12397C</div><div class="tag">Primary</div></div>
+    <div class="sw"><div class="chip" style="background:var(--ba-deep-navy)"></div><div class="name">Deep navy</div><div class="hex">#0C244A</div><div class="tag">Depth</div></div>
+    <div class="sw"><div class="chip" style="background:var(--ba-field)"></div><div class="name">Field</div><div class="hex">#0B1B32</div><div class="tag">Dark base</div></div>
+    <div class="sw"><div class="chip" style="background:var(--ba-cyan)"></div><div class="name">Cyan</div><div class="hex">#25B5C0</div><div class="tag">Accent only</div></div>
+    <div class="sw"><div class="chip" style="background:var(--ba-cyan-bright)"></div><div class="name">Bright cyan</div><div class="hex">#4ED2E0</div><div class="tag">Highlight</div></div>
+  </div>
+</body>
+</html>

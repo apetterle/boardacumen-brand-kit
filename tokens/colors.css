@@ -1,0 +1,66 @@
+/* BoardAcumen — Color tokens
+   Blue-teal "discernment" lineage. Navy carries gravity; cyan is an accent only.
+   Editorial cool tonality, high white space. Never add colors outside this set.
+
+   Two layers:
+     1. --ba-*      raw brand ramp (the palette of record)
+     2. semantic    role aliases — reference THESE in product code
+*/
+:root {
+  /* ---- Brand ramp ---- */
+  --ba-navy: #12397C;        /* primary — CTAs, core surfaces, headings */
+  --ba-deep-navy: #0C244A;   /* depth — pressed states, deepest ink */
+  --ba-field: #0B1B32;       /* dark base — nav, footer, dark sections */
+  --ba-cyan: #25B5C0;        /* accent — data, diagrams, emphasis */
+  --ba-cyan-bright: #4ED2E0; /* highlight — on-dark accents, fine details */
+
+  /* ---- Neutral ramp (cool grays) ---- */
+  --ba-neutral-0: #F8FBFD;
+  --ba-neutral-1: #E9F1F4;
+  --ba-neutral-2: #D0DEE4;
+  --ba-neutral-3: #A1B3BE;
+  --ba-neutral-4: #71838F;
+  --ba-neutral-5: #4B5B69;
+  --ba-neutral-6: #243340;
+  --ba-neutral-7: #101A27;
+
+  /* ---- Semantic states (UI signalling only) ---- */
+  --ba-success: #267C73;
+  --ba-warning: #D89A2E;
+  --ba-error:   #C64E4E;
+  --ba-info:    #1E60A7;
+
+  /* ---- Gradients — restrained, used for ribbon accents & dark cards ---- */
+  --gradient-ribbon: linear-gradient(170deg, var(--ba-navy) 0%, var(--ba-cyan) 100%);
+  --gradient-deep: linear-gradient(145deg, #16335F 0%, var(--ba-field) 100%);
+
+  /* =================================================================
+     SEMANTIC ALIASES — reference these in product code, not raw ramp.
+     ================================================================= */
+  --color-primary: var(--ba-navy);
+  --color-primary-fg: #F7FAFF;
+  --color-primary-hover: #0F3068;          /* navy darkened ~8% */
+  --color-primary-press: var(--ba-deep-navy);
+  --color-secondary: var(--ba-cyan);
+  --color-accent: var(--ba-cyan);          /* cyan, accent only — never a button fill */
+
+  /* Surfaces */
+  --surface-page: var(--ba-neutral-0);     /* page background */
+  --surface-card: #FFFFFF;                  /* raised card surface */
+  --surface-sunken: var(--ba-neutral-1);   /* inset / disabled fields */
+
+  /* Borders */
+  --border-subtle: var(--ba-neutral-1);
+  --border-default: var(--ba-neutral-2);
+  --border-strong: var(--ba-neutral-3);
+
+  /* Text hierarchy */
+  --text-strong: var(--ba-neutral-7);      /* headings, primary text */
+  --text-body: var(--ba-neutral-6);        /* body copy */
+  --text-muted: var(--ba-neutral-4);       /* secondary / captions */
+  --text-faint: var(--ba-neutral-3);       /* tertiary labels, tags */
+  --text-on-dark: #F4F8FD;
+  --text-on-dark-muted: #B3C1D1;
+
+  --color-focus: var(--ba-info);
+}

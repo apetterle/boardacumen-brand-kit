@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Board Heatmap" description="Director × Domain Competency Heatmap — the demo centerpiece. Color-coded scores, domain averages, concentration risk callout. Edit directors and scores directly." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>
+    body,html{margin:0;padding:0;background:#111;}
+    table{border-collapse:collapse;width:100%;}
+    td,th{padding:0;}
+  </style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="../deck/deck-stage.js" width="1280" height="720" hint-size="100%,100vh">
+
+  <!-- HEATMAP SLIDE -->
+  <section data-screen-label="Director Heatmap" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:32px 48px 40px;box-sizing:border-box;">
+
+    <!-- Header -->
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:20px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;margin-bottom:4px;">Board Intelligence · Acumen Corp — Main Board</div>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;font-weight:600;color:#12397C;margin:0;line-height:1.1;">Director × Domain Competency Heatmap</h2>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#71838F;margin:4px 0 0;">Color-coded scores across all 6 digital competency domains · Rubric v2.1 · June 2026</p>
+      </div>
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:22px;opacity:0.6;margin-top:4px;" />
+    </div>
+
+    <!-- Table -->
+    <div style="flex:1;overflow:hidden;border:1px solid #D0DEE4;border-radius:12px;overflow:hidden;">
+      <table style="font-family:'Source Sans 3',sans-serif;font-size:12px;">
+        <!-- Column headers -->
+        <thead>
+          <tr>
+            <th style="background:#12397C;color:#FFFFFF;font-weight:600;font-size:11px;text-align:left;padding:10px 14px;width:180px;min-width:180px;">Director</th>
+            <th style="background:#12397C;color:#FFFFFF;font-weight:600;font-size:10px;text-align:center;padding:8px 6px;width:100px;">Leadership in<br />Digital Strategy</th>
+            <th style="background:#12397C;color:#FFFFFF;font-weight:600;font-size:10px;text-align:center;padding:8px 6px;width:100px;">Cybersecurity<br />&amp; Data</th>
+            <th style="background:#12397C;color:#FFFFFF;font-weight:600;font-size:10px;text-align:center;padding:8px 6px;width:100px;">AI &amp;<br />Analytics</th>
+            <th style="background:#12397C;color:#FFFFFF;font-weight:600;font-size:10px;text-align:center;padding:8px 6px;width:100px;">Ethical<br />Governance</th>
+            <th style="background:#12397C;color:#FFFFFF;font-weight:600;font-size:10px;text-align:center;padding:8px 6px;width:110px;">Technological<br />Foresight</th>
+            <th style="background:#12397C;color:#FFFFFF;font-weight:600;font-size:10px;text-align:center;padding:8px 6px;width:110px;">Change<br />Management</th>
+            <th style="background:#0C244A;color:#FFFFFF;font-weight:700;font-size:11px;text-align:center;padding:8px 10px;width:60px;">Avg</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Margaret Chen — mixed, weak in AI -->
+          <tr>
+            <td style="padding:9px 14px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;"><div style="font-weight:600;color:#101A27;font-size:12px;">Margaret Chen</div><div style="font-size:10px;color:#A1B3BE;font-family:'IBM Plex Mono',monospace;">Board Member</div></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">52</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">78</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">42</span></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">64</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">48</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">50</span></td>
+            <td style="background:#F0F5F8;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #D0DEE4;padding:9px 10px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:#12397C;">56</span></td>
+          </tr>
+          <!-- Jordan Ellis — strong across -->
+          <tr>
+            <td style="padding:9px 14px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;"><div style="font-weight:600;color:#101A27;font-size:12px;">Jordan Ellis</div><div style="font-size:10px;color:#A1B3BE;font-family:'IBM Plex Mono',monospace;">Board Member</div></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">82</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">71</span></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">69</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">78</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">73</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">71</span></td>
+            <td style="background:#F0F5F8;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #D0DEE4;padding:9px 10px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:#12397C;">74</span></td>
+          </tr>
+          <!-- Catherine Morrow — chair, strong -->
+          <tr>
+            <td style="padding:9px 14px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;"><div style="font-weight:600;color:#101A27;font-size:12px;">Catherine Morrow</div><div style="font-size:10px;color:#25B5C0;font-family:'IBM Plex Mono',monospace;">Board Chair</div></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">86</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">72</span></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">64</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">81</span></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">67</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">78</span></td>
+            <td style="background:#F0F5F8;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #D0DEE4;padding:9px 10px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:#12397C;">75</span></td>
+          </tr>
+          <!-- David Park -->
+          <tr>
+            <td style="padding:9px 14px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;"><div style="font-weight:600;color:#101A27;font-size:12px;">David Park</div><div style="font-size:10px;color:#A1B3BE;font-family:'IBM Plex Mono',monospace;">Board Member</div></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">76</span></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">58</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">80</span></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">62</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">78</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">72</span></td>
+            <td style="background:#F0F5F8;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #D0DEE4;padding:9px 10px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:#12397C;">71</span></td>
+          </tr>
+          <!-- Dr. Sofia Ramirez — critical gaps -->
+          <tr>
+            <td style="padding:9px 14px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;"><div style="font-weight:600;color:#101A27;font-size:12px;">Dr. Sofia Ramirez</div><div style="font-size:10px;color:#A1B3BE;font-family:'IBM Plex Mono',monospace;">Board Member</div></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">44</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">50</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">52</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">76</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">72</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">40</span></td>
+            <td style="background:#F0F5F8;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #D0DEE4;padding:9px 10px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:#C64E4E;">56</span></td>
+          </tr>
+          <!-- James Thompson -->
+          <tr>
+            <td style="padding:9px 14px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;"><div style="font-weight:600;color:#101A27;font-size:12px;">James Thompson</div><div style="font-size:10px;color:#A1B3BE;font-family:'IBM Plex Mono',monospace;">Board Member</div></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">58</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">76</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">48</span></td>
+            <td style="background:#D1FAE5;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#267C73;">78</span></td>
+            <td style="background:#FEE2E2;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#C64E4E;">52</span></td>
+            <td style="background:#FEF9C3;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #E9F1F4;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#D89A2E;">56</span></td>
+            <td style="background:#F0F5F8;text-align:center;border-bottom:1px solid #E9F1F4;border-left:1px solid #D0DEE4;padding:9px 10px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:#D89A2E;">61</span></td>
+          </tr>
+          <!-- Domain Average -->
+          <tr>
+            <td style="padding:9px 14px;background:#12397C;"><div style="font-weight:700;color:#FFFFFF;font-size:12px;font-family:'IBM Plex Mono',monospace;">Domain Avg</div></td>
+            <td style="background:#12397C;text-align:center;border-left:1px solid #1E4D8C;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#FFFFFF;">67</span></td>
+            <td style="background:#12397C;text-align:center;border-left:1px solid #1E4D8C;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#FFFFFF;">67</span></td>
+            <td style="background:#12397C;text-align:center;border-left:1px solid #1E4D8C;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#4ED2E0;">61</span></td>
+            <td style="background:#12397C;text-align:center;border-left:1px solid #1E4D8C;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#FFFFFF;">73</span></td>
+            <td style="background:#12397C;text-align:center;border-left:1px solid #1E4D8C;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#FFFFFF;">65</span></td>
+            <td style="background:#12397C;text-align:center;border-left:1px solid #1E4D8C;padding:9px 6px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;color:#FFFFFF;">61</span></td>
+            <td style="background:#0C244A;text-align:center;border-left:1px solid #1E4D8C;padding:9px 10px;"><span style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:700;color:#FFFFFF;">66</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Legend + disclaimer -->
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px;">
+      <div style="display:flex;align-items:center;gap:16px;">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;letter-spacing:0.06em;">Legend:</span>
+        <span style="display:flex;align-items:center;gap:6px;"><span style="width:14px;height:14px;background:#FEE2E2;border:1px solid #D0DEE4;border-radius:3px;display:inline-block;"></span><span style="font-family:'Source Sans 3',sans-serif;font-size:11px;color:#71838F;">0–50 Critical</span></span>
+        <span style="display:flex;align-items:center;gap:6px;"><span style="width:14px;height:14px;background:#FEF9C3;border:1px solid #D0DEE4;border-radius:3px;display:inline-block;"></span><span style="font-family:'Source Sans 3',sans-serif;font-size:11px;color:#71838F;">51–70 Developing</span></span>
+        <span style="display:flex;align-items:center;gap:6px;"><span style="width:14px;height:14px;background:#D1FAE5;border:1px solid #D0DEE4;border-radius:3px;display:inline-block;"></span><span style="font-family:'Source Sans 3',sans-serif;font-size:11px;color:#71838F;">71–100 Proficient / Leading</span></span>
+      </div>
+      <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:10px;color:#A1B3BE;margin:0;max-width:440px;text-align:right;">A directional development signal — human-interpreted, version-pinned. Individual scores are private to each director; this board view is shared with the chair only.</p>
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:720}}"></script>
+</body>
+</html>

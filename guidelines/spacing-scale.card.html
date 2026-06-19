@@ -1,0 +1,29 @@
+<!-- @dsCard group="Spacing" viewport="700x150" name="Spacing scale" subtitle="4px base unit, 13 steps" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; padding: 24px; background: var(--surface-page); }
+  .row { display: flex; align-items: flex-end; gap: 14px; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .bar { width: 22px; background: var(--ba-navy); border-radius: 3px; }
+  .lbl { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); }
+  .px { font-family: var(--font-mono); font-size: 9px; color: var(--text-faint); }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="item"><div class="bar" style="height:var(--space-1)"></div><div class="lbl">1</div><div class="px">4</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-2)"></div><div class="lbl">2</div><div class="px">8</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-3)"></div><div class="lbl">3</div><div class="px">12</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-4)"></div><div class="lbl">4</div><div class="px">16</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-6)"></div><div class="lbl">6</div><div class="px">24</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-8)"></div><div class="lbl">8</div><div class="px">32</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-12)"></div><div class="lbl">12</div><div class="px">48</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-16)"></div><div class="lbl">16</div><div class="px">64</div></div>
+    <div class="item"><div class="bar" style="height:var(--space-24)"></div><div class="lbl">24</div><div class="px">96</div></div>
+  </div>
+</body>
+</html>

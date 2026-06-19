@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Instagram Feed Posts" description="5 branded 1080×1080 templates: Quote, Research Stat, Announcement, Event, Framework Tip." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>body,html{margin:0;padding:0;background:#111;}</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="../deck/deck-stage.js" width="1080" height="1080" hint-size="100%,100vh">
+
+  <!-- ══════════════════════════════════════
+       SLIDE 1 — THOUGHT LEADERSHIP QUOTE
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Quote" style="position:relative;width:100%;height:100%;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);display:flex;flex-direction:column;justify-content:center;padding:88px 80px;box-sizing:border-box;overflow:hidden;">
+    <div style="position:absolute;top:-80px;right:-80px;width:360px;height:360px;border-radius:50%;background:rgba(37,181,192,0.09);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:-40px;left:-40px;width:200px;height:200px;border-radius:50%;background:rgba(78,210,224,0.07);pointer-events:none;"></div>
+    <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:130px;line-height:0.55;color:#25B5C0;opacity:0.7;margin-bottom:28px;user-select:none;">"</div>
+    <blockquote style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-style:italic;font-weight:400;line-height:1.32;color:#FFFFFF;margin:0 0 44px;max-width:880px;">The board that governs AI with judgment will define the next decade of competitive advantage.</blockquote>
+    <div style="width:52px;height:2px;background:#25B5C0;margin-bottom:22px;"></div>
+    <div style="font-family:'Source Sans 3',sans-serif;font-size:20px;font-weight:600;color:#FFFFFF;">Dr. Andiara Petterle</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:0.08em;color:#4B5B69;margin-top:5px;">PhD · Board Digital Acumen · IBGC Faculty</div>
+    <div style="position:absolute;bottom:52px;right:64px;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:26px;opacity:0.75;" />
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SLIDE 2 — RESEARCH STATISTIC
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Stat" style="position:relative;width:100%;height:100%;background:#FFFFFF;display:flex;flex-direction:column;justify-content:center;padding:88px 80px;box-sizing:border-box;overflow:hidden;">
+    <div style="position:absolute;top:0;right:0;width:320px;height:320px;border-radius:50%;background:#F0F5F8;transform:translate(40%,-40%);pointer-events:none;"></div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:32px;">Research · BoardAcumen · 2024</div>
+    <div style="display:flex;align-items:flex-start;gap:0;line-height:1;">
+      <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:200px;font-weight:500;color:#12397C;line-height:0.88;letter-spacing:-0.04em;">82</span>
+      <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:80px;font-weight:500;color:#25B5C0;margin-top:16px;letter-spacing:-0.02em;">%</span>
+    </div>
+    <div style="width:72px;height:3px;background:linear-gradient(90deg,#12397C,#25B5C0);margin:32px 0 24px;"></div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:30px;font-weight:400;line-height:1.45;color:#243340;margin:0 0 20px;max-width:780px;">of board directors acknowledge significant knowledge gaps in digital and AI governance.</p>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.06em;color:#A1B3BE;">Governance Research · Sample n=847 · 2024</div>
+    <div style="position:absolute;bottom:52px;right:64px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.7;" />
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SLIDE 3 — PLATFORM REVEAL
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Platform" style="position:relative;width:100%;height:100%;background:#12397C;display:flex;flex-direction:row;box-sizing:border-box;overflow:hidden;">
+    <!-- Left: text -->
+    <div style="width:480px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;padding:72px 56px;position:relative;z-index:1;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:#4ED2E0;margin-bottom:24px;">The platform</div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:66px;font-weight:500;font-style:italic;line-height:1.08;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 24px;">Your readiness. Measured. Developed.</h1>
+      <div style="width:44px;height:2px;background:#4ED2E0;margin-bottom:24px;"></div>
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:19px;font-weight:400;line-height:1.55;color:rgba(255,255,255,0.7);margin:0 0 32px;">Six competency domains. Scenario-based. Human-interpreted. A signal you can act on.</p>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.12em;color:#4ED2E0;">boardacumen.com</div>
+      <div style="position:absolute;bottom:44px;left:56px;">
+        <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:22px;opacity:0.7;" />
+      </div>
+    </div>
+    <!-- Right: product screenshot -->
+    <div style="flex:1;position:relative;overflow:hidden;">
+      <img src="../../assets/mockups/chatgpt_board_overview_mac.png" alt="BoardAcumen board overview" style="position:absolute;top:0;right:0;height:100%;width:auto;max-width:none;object-fit:cover;object-position:top right;" />
+      <!-- Left-edge fade into navy -->
+      <div style="position:absolute;left:0;top:0;width:120px;height:100%;background:linear-gradient(90deg,#12397C,transparent);pointer-events:none;"></div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SLIDE 4 — EVENT / WEBINAR PROMO
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Event" style="position:relative;width:100%;height:100%;background:#FFFFFF;display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;">
+    <!-- Navy header band -->
+    <div style="background:#12397C;padding:56px 80px 48px;flex-shrink:0;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:#4ED2E0;margin-bottom:16px;">Live webinar</div>
+      <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0;max-width:780px;">Board Digital Readiness:<br /><em style="font-style:italic;">What Distinguished Looks Like</em></h2>
+    </div>
+    <!-- White content area -->
+    <div style="flex:1;padding:40px 80px;display:flex;flex-direction:column;justify-content:space-between;">
+      <div style="display:flex;flex-direction:column;gap:18px;">
+        <div style="display:flex;align-items:center;gap:20px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#A1B3BE;width:80px;">Date</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:22px;font-weight:600;color:#101A27;">Tuesday, 15 July 2026</div>
+        </div>
+        <div style="height:1px;background:#E9F1F4;"></div>
+        <div style="display:flex;align-items:center;gap:20px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#A1B3BE;width:80px;">Time</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:22px;font-weight:600;color:#101A27;">10:00 GMT · 18:00 GST</div>
+        </div>
+        <div style="height:1px;background:#E9F1F4;"></div>
+        <div style="display:flex;align-items:center;gap:20px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:#A1B3BE;width:80px;">Format</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:22px;font-weight:600;color:#101A27;">60 min · Live Q&amp;A · Recorded</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <div style="background:#12397C;border-radius:8px;padding:16px 32px;">
+          <span style="font-family:'Source Sans 3',sans-serif;font-size:18px;font-weight:600;color:#FFFFFF;">Register — boardacumen.com</span>
+        </div>
+        <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.7;" />
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       SLIDE 5 — FRAMEWORK / TIP
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Framework" style="position:relative;width:100%;height:100%;background:#F4F8FD;display:flex;flex-direction:column;justify-content:center;padding:80px;box-sizing:border-box;overflow:hidden;">
+    <div style="position:absolute;bottom:-80px;right:-80px;width:300px;height:300px;border-radius:50%;background:rgba(18,57,124,0.06);pointer-events:none;"></div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:#25B5C0;margin-bottom:18px;">Framework</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:54px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 36px;">Four questions every board should ask about AI.</h2>
+    <div style="display:flex;flex-direction:column;gap:20px;">
+      <div style="display:flex;gap:24px;align-items:flex-start;">
+        <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:#25B5C0;line-height:1;min-width:40px;">1</span>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:21px;font-weight:400;line-height:1.45;color:#243340;margin:0;padding-top:8px;">Do we know which AI systems are making decisions that affect our stakeholders?</p>
+      </div>
+      <div style="display:flex;gap:24px;align-items:flex-start;">
+        <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:#25B5C0;line-height:1;min-width:40px;">2</span>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:21px;font-weight:400;line-height:1.45;color:#243340;margin:0;padding-top:8px;">Can we explain those decisions to a regulator or an investor?</p>
+      </div>
+      <div style="display:flex;gap:24px;align-items:flex-start;">
+        <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:#25B5C0;line-height:1;min-width:40px;">3</span>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:21px;font-weight:400;line-height:1.45;color:#243340;margin:0;padding-top:8px;">Who on the board has the competency to challenge those answers?</p>
+      </div>
+      <div style="display:flex;gap:24px;align-items:flex-start;">
+        <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:600;color:#25B5C0;line-height:1;min-width:40px;">4</span>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:21px;font-weight:400;line-height:1.45;color:#243340;margin:0;padding-top:8px;">What is our development plan for the gaps we find?</p>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:52px;right:64px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.7;" />
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1080,&quot;height&quot;:1080}}"></script>
+</body>
+</html>

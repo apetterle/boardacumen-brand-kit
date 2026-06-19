@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Presentation Deck" description="Standard BoardAcumen slide deck — white content slides with navy cover, section, and closing slides." -->
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>
+    body, html { margin: 0; padding: 0; background: #0B1B32; }
+  </style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1280" height="720" hint-size="100%,100vh">
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 01 — TITLE
+       Dark navy cover: headline + sub + presenters
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="01 Title" style="position:relative;width:100%;height:100%;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);display:flex;flex-direction:column;justify-content:center;padding:0 96px;overflow:hidden;box-sizing:border-box;">
+
+    <!-- Decorative circles top-right -->
+    <div style="position:absolute;top:-60px;right:-60px;width:320px;height:320px;border-radius:50%;background:rgba(37,181,192,0.12);pointer-events:none;"></div>
+    <div style="position:absolute;top:20px;right:20px;width:160px;height:160px;border-radius:50%;background:rgba(78,210,224,0.18);pointer-events:none;"></div>
+    <div style="position:absolute;top:60px;right:140px;width:80px;height:80px;border-radius:50%;background:rgba(37,181,192,0.22);pointer-events:none;"></div>
+
+    <!-- Eyebrow -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:#4ED2E0;margin-bottom:28px;">BoardAcumen · Confidential</div>
+
+    <!-- Main headline -->
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;font-weight:500;line-height:1.06;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 24px;max-width:780px;">Board intelligence<br /><em style="font-style:italic;color:#B3D4F8;">with discernment.</em></h1>
+
+    <!-- Subtitle -->
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:20px;font-weight:400;color:#B3C1D1;margin:0 0 0;max-width:600px;line-height:1.55;">An evidence-based read on digital and AI governance readiness — presented with the composure those conversations deserve.</p>
+
+    <!-- Thin teal rule -->
+    <div style="width:64px;height:2px;background:#25B5C0;margin:36px 0;"></div>
+
+    <!-- Presenters row -->
+    <div style="display:flex;gap:48px;align-items:flex-start;">
+      <div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:600;color:#FFFFFF;">Dr. Andiara Petterle</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#71838F;margin-top:4px;">PhD · Board Digital Acumen · IBGC Faculty</div>
+      </div>
+      <div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:600;color:#FFFFFF;">Michael Hathorn</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#71838F;margin-top:4px;">Commercial · Gulf / Asia / Europe</div>
+      </div>
+    </div>
+
+    <!-- Logo + date bottom -->
+    <div style="position:absolute;bottom:40px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:28px;opacity:0.9;" />
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#4B5B69;">2026</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 02 — SECTION DIVIDER
+       Navy accent: numbered section opener
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="02 Section" style="position:relative;width:100%;height:100%;background:#12397C;display:flex;flex-direction:column;justify-content:center;padding:0 96px;overflow:hidden;box-sizing:border-box;">
+
+    <!-- Ghost number backdrop -->
+    <div style="position:absolute;right:60px;top:50%;transform:translateY(-50%);font-family:'Cormorant Garamond',Georgia,serif;font-size:280px;font-weight:600;color:rgba(255,255,255,0.06);line-height:1;user-select:none;pointer-events:none;">01</div>
+
+    <!-- Decorative circles -->
+    <div style="position:absolute;bottom:-80px;right:-80px;width:280px;height:280px;border-radius:50%;background:rgba(78,210,224,0.12);pointer-events:none;"></div>
+
+    <!-- Eyebrow -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#4ED2E0;margin-bottom:20px;">Section 01</div>
+
+    <!-- Section title -->
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:60px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 28px;max-width:640px;">The Governance<br />Landscape</h2>
+
+    <!-- Rule -->
+    <div style="width:48px;height:2px;background:#4ED2E0;margin-bottom:28px;"></div>
+
+    <!-- Brief descriptor -->
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:18px;color:rgba(255,255,255,0.65);margin:0;max-width:500px;line-height:1.55;">Why digital and AI governance has moved from IT to the boardroom table — and what that demands of directors today.</p>
+
+    <!-- Logo bottom -->
+    <div style="position:absolute;bottom:40px;left:96px;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:26px;opacity:0.7;" />
+    </div>
+
+    <!-- Slide number -->
+    <div style="position:absolute;bottom:44px;right:96px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:rgba(255,255,255,0.3);">02 / 07</div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 03 — CONTENT (bullets)
+       White: headline + rule + bullet list
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="03 Content" style="position:relative;width:100%;height:100%;background:#FFFFFF;display:flex;flex-direction:column;padding:64px 96px 72px;box-sizing:border-box;">
+
+    <!-- Headline -->
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:46px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 0;max-width:760px;">Digital governance is now a board-level imperative — yet most boards are not ready.</h2>
+
+    <!-- Teal rule -->
+    <div style="width:100%;height:1px;background:#D0DEE4;margin:22px 0 32px;position:relative;">
+      <div style="position:absolute;left:0;top:0;width:80px;height:2px;background:#25B5C0;margin-top:-0.5px;"></div>
+    </div>
+
+    <!-- Two-column bullet layout -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px 56px;flex:1;">
+      <div style="display:flex;flex-direction:column;gap:20px;">
+
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:3px;min-width:3px;height:100%;background:linear-gradient(180deg,#12397C,#25B5C0);border-radius:2px;margin-top:4px;align-self:stretch;"></div>
+          <div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:17px;font-weight:600;color:#101A27;margin-bottom:4px;">AI has entered the boardroom</div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.6;">Regulators, investors, and CEOs now ask: does this board understand the AI and cyber bets it is approving?</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:3px;min-width:3px;background:linear-gradient(180deg,#12397C,#25B5C0);border-radius:2px;margin-top:4px;align-self:stretch;"></div>
+          <div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:17px;font-weight:600;color:#101A27;margin-bottom:4px;">Traditional CVs are not enough</div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.6;">Professional reputation signals what a director has done — not how they reason under digital and AI pressure.</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:3px;min-width:3px;background:linear-gradient(180deg,#12397C,#25B5C0);border-radius:2px;margin-top:4px;align-self:stretch;"></div>
+          <div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:17px;font-weight:600;color:#101A27;margin-bottom:4px;">Liability is no longer theoretical</div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.6;">A single AI deployment decision can expose billions in regulatory risk or unlock transformational growth.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:20px;">
+
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:3px;min-width:3px;background:linear-gradient(180deg,#12397C,#25B5C0);border-radius:2px;margin-top:4px;align-self:stretch;"></div>
+          <div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:17px;font-weight:600;color:#101A27;margin-bottom:4px;">Six competencies define readiness</div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.6;">Digital strategy, data governance, AI oversight, cyber posture, transformation, and talent — each scored against a published rubric.</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:16px;align-items:flex-start;">
+          <div style="width:3px;min-width:3px;background:linear-gradient(180deg,#12397C,#25B5C0);border-radius:2px;margin-top:4px;align-self:stretch;"></div>
+          <div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:17px;font-weight:600;color:#101A27;margin-bottom:4px;">Human interpretation, always</div>
+            <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.6;">The assessment produces a directional signal — never an automated verdict on a person. A qualified advisor reads every result.</div>
+          </div>
+        </div>
+
+        <div style="background:#F0F5F8;border-radius:10px;padding:18px 20px;border-left:3px solid #25B5C0;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:6px;">Key principle</div>
+          <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-style:italic;color:#101A27;line-height:1.4;">"Directional · Evidence-based · Human-interpreted — never an automated verdict."</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div style="position:absolute;bottom:32px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:16px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.8;" />
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#A1B3BE;">03 / 07 · CONFIDENTIAL</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 04 — STATISTICS
+       White: three big-number callouts
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="04 Stats" style="position:relative;width:100%;height:100%;background:#FFFFFF;display:flex;flex-direction:column;padding:64px 96px 72px;box-sizing:border-box;">
+
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#25B5C0;margin-bottom:16px;">The evidence base</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:46px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 0;max-width:760px;">Research confirms what governance leaders already sense.</h2>
+    <div style="width:100%;height:1px;background:#D0DEE4;margin:22px 0 40px;position:relative;">
+      <div style="position:absolute;left:0;top:0;width:80px;height:2px;background:#25B5C0;margin-top:-0.5px;"></div>
+    </div>
+
+    <!-- Stats row -->
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:#D0DEE4;border:1px solid #D0DEE4;border-radius:16px;overflow:hidden;flex:1;max-height:280px;">
+
+      <div style="background:#FFFFFF;padding:36px 36px;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:84px;font-weight:500;line-height:1;color:#12397C;letter-spacing:-0.02em;">18<span style="font-size:40px;">%</span></div>
+        <div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:600;color:#101A27;margin-bottom:6px;">Director confidence</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.5;">of directors report high confidence in overseeing digital initiatives effectively.</div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.08em;color:#A1B3BE;margin-top:10px;">Petterle Research · 2024</div>
+        </div>
+      </div>
+
+      <div style="background:#12397C;padding:36px 36px;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:84px;font-weight:500;line-height:1;color:#FFFFFF;letter-spacing:-0.02em;">82<span style="font-size:40px;">%</span></div>
+        <div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:600;color:#FFFFFF;margin-bottom:6px;">Knowledge gaps</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#B3C1D1;line-height:1.5;">acknowledge significant gaps in emerging technology governance capability.</div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.08em;color:#71838F;margin-top:10px;">Governance Research · 2024</div>
+        </div>
+      </div>
+
+      <div style="background:#F0F5F8;padding:36px 36px;display:flex;flex-direction:column;justify-content:space-between;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:84px;font-weight:500;line-height:1;color:#25B5C0;letter-spacing:-0.02em;">+30<span style="font-size:40px;">pp</span></div>
+        <div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:600;color:#101A27;margin-bottom:6px;">Performance correlation</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.5;">associated growth where boards have 3+ digitally savvy directors. Correlational — not causal.</div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.08em;color:#A1B3BE;margin-top:10px;">MIT CISR · 2023</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div style="position:absolute;bottom:32px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:16px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.8;" />
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#A1B3BE;">04 / 07 · CONFIDENTIAL</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 05 — TWO COLUMN
+       White: headline + two content panels side by side
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="05 Two Column" style="position:relative;width:100%;height:100%;background:#FFFFFF;display:flex;flex-direction:column;padding:64px 96px 72px;box-sizing:border-box;">
+
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:46px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 0;max-width:780px;">A structured read on governance maturity — four tiers, plainly defined.</h2>
+    <div style="width:100%;height:1px;background:#D0DEE4;margin:22px 0 32px;position:relative;">
+      <div style="position:absolute;left:0;top:0;width:80px;height:2px;background:#25B5C0;margin-top:-0.5px;"></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;flex:1;align-items:start;">
+
+      <!-- Left column -->
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#12397C;margin-bottom:4px;">Maturity tiers</div>
+
+        <div style="display:flex;align-items:center;gap:14px;padding:16px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;width:72px;flex-shrink:0;">Emerging</div>
+          <div style="flex:1;height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:28%;height:100%;background:#D0DEE4;border-radius:999px;"></div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#12397C;width:32px;text-align:right;">28</div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;padding:16px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;width:72px;flex-shrink:0;">Developing</div>
+          <div style="flex:1;height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:52%;height:100%;background:linear-gradient(90deg,#12397C,#25B5C0);border-radius:999px;"></div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#12397C;width:32px;text-align:right;">52</div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;padding:16px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;width:72px;flex-shrink:0;">Established</div>
+          <div style="flex:1;height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:74%;height:100%;background:linear-gradient(90deg,#12397C,#25B5C0);border-radius:999px;"></div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#12397C;width:32px;text-align:right;">74</div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;padding:16px 20px;background:#F0F5F8;border:1px solid #25B5C0;border-radius:10px;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#25B5C0;width:72px;flex-shrink:0;">Distinguished</div>
+          <div style="flex:1;height:8px;border-radius:999px;background:#D0DEE4;overflow:hidden;"><div style="width:91%;height:100%;background:linear-gradient(90deg,#12397C,#4ED2E0);border-radius:999px;"></div></div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#12397C;width:32px;text-align:right;">91</div>
+        </div>
+
+      </div>
+
+      <!-- Right column -->
+      <div style="display:flex;flex-direction:column;gap:14px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#12397C;margin-bottom:4px;">What distinguishes the tier</div>
+
+        <div style="padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;border-left:3px solid #D0DEE4;">
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#101A27;margin-bottom:4px;">Emerging</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.55;">Awareness of the issues; limited ability to challenge management's technology decisions with precision.</div>
+        </div>
+
+        <div style="padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;border-left:3px solid #A1B3BE;">
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#101A27;margin-bottom:4px;">Developing</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.55;">Can engage the right questions; occasionally needs to defer where depth is insufficient.</div>
+        </div>
+
+        <div style="padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;border-left:3px solid #12397C;">
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#101A27;margin-bottom:4px;">Established · Distinguished</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.55;">Provides independent technical challenge; shapes digital strategy with authority and evidence.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div style="position:absolute;bottom:32px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:16px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.8;" />
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#A1B3BE;">05 / 07 · CONFIDENTIAL</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 06 — PLATFORM SHOWCASE
+       White: product screenshot + caption
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="06 Platform" style="position:relative;width:100%;height:100%;background:#F4F8FD;display:flex;flex-direction:row;align-items:stretch;box-sizing:border-box;overflow:hidden;">
+
+    <!-- Left: copy -->
+    <div style="width:400px;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;padding:64px 52px;background:#FFFFFF;border-right:1px solid #D0DEE4;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:#25B5C0;margin-bottom:20px;">The platform</div>
+      <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 20px;">Measure it. Develop it. Track it over time.</h2>
+      <div style="width:40px;height:2px;background:#25B5C0;margin-bottom:20px;"></div>
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:16px;color:#4B5B69;line-height:1.6;margin:0 0 28px;">Directors assess across six domains. Advisors interpret. The board sees aggregated readiness — and a clear development roadmap.</p>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:5px;height:5px;border-radius:50%;background:#25B5C0;flex-shrink:0;"></div><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;">Scenario-based assessment</span></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:5px;height:5px;border-radius:50%;background:#25B5C0;flex-shrink:0;"></div><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;">Human-interpreted rubric v2.1</span></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:5px;height:5px;border-radius:50%;background:#25B5C0;flex-shrink:0;"></div><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;">Board-level aggregated view</span></div>
+        <div style="display:flex;align-items:center;gap:10px;"><div style="width:5px;height:5px;border-radius:50%;background:#25B5C0;flex-shrink:0;"></div><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;">Personalised development plans</span></div>
+      </div>
+    </div>
+
+    <!-- Right: screenshot -->
+    <div style="flex:1;position:relative;overflow:hidden;background:#FFFFFF;">
+      <img src="../../assets/mockups/chatgpt_insights_mac.png" alt="BoardAcumen platform — My Insights" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:top left;" />
+      <!-- Subtle vignette -->
+      <div style="position:absolute;inset:0;box-shadow:inset 0 0 60px rgba(248,251,253,0.3);pointer-events:none;"></div>
+    </div>
+
+    <!-- Footer -->
+    <div style="position:absolute;bottom:32px;left:52px;right:52px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:16px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.8;" />
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#A1B3BE;">06 / 08 · CONFIDENTIAL</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 07 — PULL QUOTE
+       Pale ground: large italic serif quote
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="07 Quote" style="position:relative;width:100%;height:100%;background:#F4F8FD;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:80px 120px;box-sizing:border-box;text-align:center;overflow:hidden;">
+
+    <!-- Background circle accent -->
+    <div style="position:absolute;left:-120px;bottom:-120px;width:400px;height:400px;border-radius:50%;background:rgba(18,57,124,0.05);pointer-events:none;"></div>
+
+    <!-- Opening mark -->
+    <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:96px;line-height:0.6;color:#25B5C0;margin-bottom:28px;opacity:0.6;">"</div>
+
+    <!-- Quote body -->
+    <blockquote style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-style:italic;font-weight:400;line-height:1.35;letter-spacing:-0.01em;color:#101A27;margin:0 0 36px;max-width:820px;">Write like a trusted advisor, not a promoter. Let insight land with space around it.</blockquote>
+
+    <!-- Teal rule -->
+    <div style="width:48px;height:2px;background:#25B5C0;margin-bottom:24px;"></div>
+
+    <!-- Attribution -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#4B5B69;">BoardAcumen Voice Guide</div>
+
+    <!-- Logo bottom -->
+    <div style="position:absolute;bottom:40px;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #D0DEE4;padding-top:16px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:24px;opacity:0.7;" />
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#A1B3BE;">07 / 08 · CONFIDENTIAL</div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════════
+       SLIDE 07 — CLOSING
+       Dark navy: centered CTA + contact
+  ═══════════════════════════════════════════════════ -->
+  <section data-screen-label="08 Closing" style="position:relative;width:100%;height:100%;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 120px;box-sizing:border-box;overflow:hidden;">
+
+    <!-- Decorative circles -->
+    <div style="position:absolute;top:-80px;left:-80px;width:320px;height:320px;border-radius:50%;background:rgba(37,181,192,0.08);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:-40px;right:-40px;width:200px;height:200px;border-radius:50%;background:rgba(78,210,224,0.1);pointer-events:none;"></div>
+
+    <!-- Eyebrow -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#4ED2E0;margin-bottom:28px;">Advisory desk open</div>
+
+    <!-- Headline -->
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 20px;max-width:720px;">Bring discernment to the board table.</h2>
+
+    <!-- Teal rule -->
+    <div style="width:56px;height:2px;background:#25B5C0;margin:0 auto 28px;"></div>
+
+    <!-- Sub -->
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:18px;color:#B3C1D1;margin:0 0 48px;max-width:520px;line-height:1.6;">A measured, evidence-based read on governance readiness — scoped, scheduled, and presented with the composure those conversations deserve.</p>
+
+    <!-- Contact row -->
+    <div style="display:flex;gap:48px;justify-content:center;align-items:flex-start;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Schedule a review</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;color:#FFFFFF;">hello@boardacumen.com</div>
+      </div>
+      <div style="width:1px;background:rgba(255,255,255,0.15);align-self:stretch;"></div>
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Online</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;color:#FFFFFF;">boardacumen.com</div>
+      </div>
+    </div>
+
+    <!-- Logo bottom -->
+    <div style="position:absolute;bottom:40px;left:0;right:0;display:flex;justify-content:center;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:28px;opacity:0.8;" />
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:720}}"></script>
+</body>
+</html>

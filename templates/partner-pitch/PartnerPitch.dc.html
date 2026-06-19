@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Partner Brief" description="15-slide partner pitch deck. Claim-clean. For governance institutes, executive-search firms, and direct boards." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>body,html{margin:0;padding:0;background:#111;}</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="../deck/deck-stage.js" width="1280" height="720" hint-size="100%,100vh">
+
+  <!-- 01 COVER -->
+  <section data-screen-label="01 Cover" style="position:relative;width:100%;height:100%;background:#0C244A;display:flex;flex-direction:column;justify-content:center;padding:0 80px;box-sizing:border-box;overflow:hidden;">
+    <div style="position:absolute;top:-80px;right:-80px;width:480px;height:480px;border-radius:50%;background:rgba(37,181,192,0.08);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:60px;right:60px;width:200px;height:200px;border-radius:50%;background:rgba(78,210,224,0.1);pointer-events:none;"></div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#4ED2E0;margin-bottom:18px;">Partner Brief · Confidential</div>
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:80px;font-weight:600;color:#FFFFFF;margin:0 0 10px;line-height:1.0;letter-spacing:-0.02em;">BoardAcumen</h1>
+    <p style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:28px;color:#25B5C0;margin:0 0 16px;">Board intelligence with discernment.</p>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:16px;color:#A1B3BE;margin:0 0 0;max-width:640px;">A partnership in board digital &amp; AI-governance readiness.</p>
+    <div style="position:absolute;bottom:32px;left:80px;right:80px;border-top:1px solid #243340;padding-top:18px;display:flex;justify-content:space-between;align-items:center;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:22px;opacity:0.75;" />
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;">Dr. Andiara Petterle, Founder · Michael Hathorn, Co-founder</div>
+    </div>
+  </section>
+
+
+  <!-- 02 PROBLEM -->
+  <section data-screen-label="02 Problem" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">The boardroom problem</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 36px;line-height:1.1;">Boards are accountable for AI they can't yet read.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;flex:1;align-items:center;">
+      <div style="text-align:center;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:80px;font-weight:600;color:#12397C;line-height:1;letter-spacing:-0.03em;">~66%</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin:8px 0 6px;">directors: limited/no AI knowledge</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#71838F;">Deloitte — 700 directors, 56 countries</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:80px;font-weight:600;color:#12397C;line-height:1;letter-spacing:-0.03em;">~13%</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin:8px 0 6px;">S&amp;P 500 boards with an AI expert</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#71838F;">The supply gap</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:80px;font-weight:600;color:#12397C;line-height:1;letter-spacing:-0.03em;">27%</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin:8px 0 6px;">of evaluations use an independent party</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#71838F;">Spencer Stuart 2025</div>
+      </div>
+    </div>
+    <div style="padding:14px 20px;background:#E9F1F4;border-left:3px solid #25B5C0;margin-top:24px;">
+      <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:14px;color:#243340;margin:0;">A CV says what a director has done. It can't show how they'll reason when an AI decision lands on the agenda.</p>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">02 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 03 WHY NOW -->
+  <section data-screen-label="03 Why Now" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Why now</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 28px;line-height:1.1;">AI oversight is now a board-level duty.</h2>
+    <div style="display:flex;flex-direction:column;gap:14px;flex:1;justify-content:center;">
+      <div style="display:flex;gap:28px;align-items:flex-start;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#25B5C0;margin-top:5px;flex-shrink:0;"></div>
+        <div style="flex:1;"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;">EU</span><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin-left:12px;">AI Act Article 4 — an AI-literacy duty for boards and staff (in force Feb 2025)</span></div>
+      </div>
+      <div style="display:flex;gap:28px;align-items:flex-start;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#25B5C0;margin-top:5px;flex-shrink:0;"></div>
+        <div style="flex:1;"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;">USA</span><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin-left:12px;">Delaware Caremark / Marchand duty-of-oversight extended to AI</span></div>
+      </div>
+      <div style="display:flex;gap:28px;align-items:flex-start;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#25B5C0;margin-top:5px;flex-shrink:0;"></div>
+        <div style="flex:1;"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;">Singapore</span><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin-left:12px;">MAS sets board-level AI oversight expectations</span></div>
+      </div>
+      <div style="display:flex;gap:28px;align-items:flex-start;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#25B5C0;margin-top:5px;flex-shrink:0;"></div>
+        <div style="flex:1;"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;">India</span><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin-left:12px;">SEBI requires a board-approved AI framework</span></div>
+      </div>
+      <div style="display:flex;gap:28px;align-items:flex-start;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#25B5C0;margin-top:5px;flex-shrink:0;"></div>
+        <div style="flex:1;"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;">Hong Kong</span><span style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin-left:12px;">HKEX board-skills-matrix disclosure now effective (1 Jul 2025)</span></div>
+      </div>
+    </div>
+    <div style="padding:14px 20px;background:#E9F1F4;border-left:3px solid #25B5C0;margin-top:20px;">
+      <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:14px;color:#243340;margin:0;">The duty is here. The instrument to develop against it is not — yet.</p>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">03 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 04 THE GAP -->
+  <section data-screen-label="04 The Gap" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">The gap</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 16px;line-height:1.1;">The question the field doesn't answer.</h2>
+    <blockquote style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:22px;color:#0C244A;margin:0 0 12px;padding:0;border:none;line-height:1.4;">"Credentials tell you what someone has done; behaviours tell you how they will perform when it matters."</blockquote>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#25B5C0;margin-bottom:24px;">— A view from across the board-intelligence field</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;flex:1;align-items:start;">
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;padding:18px 16px;">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:700;color:#12397C;margin-bottom:8px;">Skills matrix</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;">An inventory of the past</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;padding:18px 16px;">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:700;color:#12397C;margin-bottom:8px;">Certification</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;">Proof of attendance</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;padding:18px 16px;">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:700;color:#12397C;margin-bottom:8px;">Board evaluation</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;">Perception of effectiveness</div>
+      </div>
+      <div style="background:#E9F1F4;border:1px solid #25B5C0;border-radius:10px;padding:18px 16px;">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:700;color:#25B5C0;margin-bottom:8px;">BoardAcumen</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#243340;">The read on reasoning for the decisions ahead</div>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">04 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 05 WHAT IT IS -->
+  <section data-screen-label="05 What It Is" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:row;gap:32px;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="flex:1;display:flex;flex-direction:column;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">What it is</div>
+      <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 20px;line-height:1.1;">A directional signal — never a verdict.</h2>
+      <ul style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;line-height:1.65;padding-left:18px;margin:0 0 20px;display:flex;flex-direction:column;gap:10px;list-style:none;padding:0;">
+        <li style="display:flex;gap:12px;"><span style="color:#25B5C0;margin-top:2px;">→</span>BoardAcumen reads how a director reasons through realistic digital and AI dilemmas — across six governance competencies.</li>
+        <li style="display:flex;gap:12px;"><span style="color:#25B5C0;margin-top:2px;">→</span>It produces a transparent, evidence-based development signal a qualified human interprets — never an automated verdict on a person.</li>
+      </ul>
+    </div>
+    <div style="width:340px;flex-shrink:0;display:flex;flex-direction:column;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:12px;">The six competencies</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1;">
+        <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:8px;padding:14px 12px;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#12397C;">Digital strategy</div>
+        <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:8px;padding:14px 12px;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#12397C;">Cybersecurity &amp; data</div>
+        <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:8px;padding:14px 12px;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#12397C;">AI &amp; analytics</div>
+        <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:8px;padding:14px 12px;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#12397C;">Ethical governance</div>
+        <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:8px;padding:14px 12px;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#12397C;">Technology foresight</div>
+        <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:8px;padding:14px 12px;font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#12397C;">Change &amp; culture</div>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">05 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 06 HOW IT WORKS -->
+  <section data-screen-label="06 How It Works" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">How it works</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 24px;line-height:1.1;">Assess · signal · develop · repeat.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:16px;flex:1;">
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">01</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;">Assess</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">Scenario assessment across the six competencies</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">02</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;">Signal</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">A directional, human-interpreted read + a board-level heatmap for the chair</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">03</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;">Develop</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">A personalized development plan for each director</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">04</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;">Rhythm</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">A 90-day cadence that rides the mandated evaluation cycle</div>
+      </div>
+    </div>
+    <div style="padding:12px 18px;background:#E9F1F4;border-left:3px solid #25B5C0;margin-top:18px;display:flex;gap:12px;">
+      <span style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#243340;">Individual results are private to the director; the board sees aggregated, dispersion views. The instrument is version-pinned over time, so movement reflects the director — not the model.</span>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">06 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 07 TRUST -->
+  <section data-screen-label="07 Trust" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">A stable, trustworthy instrument</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 24px;line-height:1.1;">Built for the most sensitive data in governance.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:16px;flex:1;">
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Transparent</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;margin-bottom:8px;">Published rubrics</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">Expert-built and inspectable — not a black box</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Human-led</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;margin-bottom:8px;">Human-in-the-loop</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">A qualified person interprets every result</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Stable</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;margin-bottom:8px;">Version-pinned</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">Re-baselined and disclosed on any model change</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Private</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;margin-bottom:8px;">Privacy by design</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">Data-minimized, consent-based, GDPR/LGPD-aligned</div>
+      </div>
+    </div>
+    <div style="padding:12px 18px;background:#E9F1F4;border-left:3px solid #25B5C0;margin-top:16px;">
+      <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:13px;color:#243340;margin:0;">Nothing is aggregated or named without explicit consent. This is what makes it safe to co-brand.</p>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">07 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 08 RESEARCH -->
+  <section data-screen-label="08 Research" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Grounded in research &amp; standards</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 28px;line-height:1.1;">Quietly rigorous, openly mapped.</h2>
+    <div style="display:flex;flex-direction:column;gap:16px;flex:1;justify-content:center;">
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#12397C;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">Built on Dr. Andiara Petterle's peer-reviewed doctoral research, <em>"Measuring Digital Acumen at Board Level."</em> An independent psychometric committee governs item design, rubrics, and calibration.</p>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#12397C;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">The six competencies are mapped, openly, to <strong>NIST AI RMF</strong> (Govern / Map / Measure / Manage) and <strong>ISO/IEC 42001</strong> — so the work sits inside the frameworks your boards already answer to.</p>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#E9F1F4;border:1px solid #25B5C0;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#25B5C0;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;font-style:italic;">Credibility you can put your name beside.</p>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">08 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 09 BENCHMARK -->
+  <section data-screen-label="09 Benchmark" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">The benchmark</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 28px;line-height:1.1;">The first reasoning-based board benchmark.</h2>
+    <div style="display:flex;flex-direction:column;gap:16px;flex:1;justify-content:center;">
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#12397C;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">Every assessment contributes — consented and de-identified — to a governance-grade benchmark of how directors reason under AI pressure.</p>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#12397C;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">Partners gain peer insight no skills matrix or perception survey can offer: not what boards have done, but how they think. Individuals are never named; boards see aggregated, comparative views.</p>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#E9F1F4;border:1px solid #25B5C0;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#25B5C0;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;font-style:italic;">A shared asset that gets more valuable to every partner as it grows.</p>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">09 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 10 WAYS TO PARTNER -->
+  <section data-screen-label="10 Ways to Partner" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Ways to partner</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 24px;line-height:1.1;">Three ways to work together.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;flex:1;">
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">Institutes</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;margin-bottom:4px;">Institutional partners</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.6;">License and co-brand the credential inside your director programmes. An Authorized Development Partner model.</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">Search</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;margin-bottom:4px;">Executive search</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.6;">Embed the instrument as a value-add inside your board-evaluation and succession work. Co-branded; decision-support only.</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">Boards</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;margin-bottom:4px;">Listed companies &amp; boards</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.6;">A board licence + a 90-day governance rhythm for your own board. Start with a single cohort.</div>
+      </div>
+    </div>
+    <div style="padding:12px 18px;background:#E9F1F4;border-left:3px solid #25B5C0;margin-top:16px;">
+      <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:13px;color:#243340;margin:0;">Same instrument, shaped to how you already serve boards.</p>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">10 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 11 WHAT YOU GAIN -->
+  <section data-screen-label="11 What You Gain" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">What you gain</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 24px;line-height:1.1;">Why partners choose BoardAcumen.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:16px;flex:1;">
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">01</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;">A sharper instrument</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">Reasoning under pressure — not a CV inventory or a perception survey</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">02</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;">Co-branding &amp; credibility</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">Research-grounded, governance-grade, safe to put your name beside</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">03</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;">A recurring relationship</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">The 90-day rhythm turns a one-off into ongoing development</div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:22px 18px;display:flex;flex-direction:column;gap:8px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;">04</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#12397C;">Peer benchmark insight</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.55;">Comparative views your existing tools can't produce</div>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">11 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 12 PROOF -->
+  <section data-screen-label="12 Proof" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Proof &amp; credibility</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 24px;line-height:1.1;">Who is behind it.</h2>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1;align-items:start;">
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px 22px;display:flex;gap:16px;">
+        <div style="width:44px;height:44px;border-radius:50%;background:#12397C;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:600;color:#FFFFFF;">AP</div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#25B5C0;margin-bottom:4px;">Founder</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;margin-bottom:8px;">Dr. Andiara Petterle</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.6;">Sitting board director · PhD, Measuring Digital Acumen at Board Level · IBGC faculty · 25+ years across boards, transformation and technology</div>
+        </div>
+      </div>
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px 22px;display:flex;gap:16px;">
+        <div style="width:44px;height:44px;border-radius:50%;background:#12397C;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;font-weight:600;color:#FFFFFF;">MH</div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#25B5C0;margin-bottom:4px;">Co-founder</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;font-weight:700;color:#12397C;margin-bottom:8px;">Michael Hathorn</div>
+          <div style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;line-height:1.6;">Commercial lead · Governance networks across the Gulf, Asia and Europe · In the rooms where boards are built</div>
+        </div>
+      </div>
+    </div>
+    <div style="padding:14px 20px;background:#E9F1F4;border-left:3px solid #25B5C0;margin-top:16px;">
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#243340;margin:0;">Going into co-branded cohorts with IBGC (Brazil), GCC BDI (Gulf) and St. Gallen ICCG (Europe), governed by an independent psychometric committee.</p>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">12 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 13 THE PILOT -->
+  <section data-screen-label="13 The Pilot" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">The first step</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 28px;line-height:1.1;">A low-risk co-branded pilot.</h2>
+    <div style="display:flex;flex-direction:column;gap:0;flex:1;justify-content:center;position:relative;padding-left:28px;">
+      <div style="position:absolute;left:7px;top:12px;bottom:12px;width:2px;background:#D0DEE4;border-radius:1px;"></div>
+      <div style="display:flex;gap:20px;align-items:flex-start;margin-bottom:24px;position:relative;">
+        <div style="width:16px;height:16px;border-radius:50%;background:#25B5C0;flex-shrink:0;margin-top:2px;position:absolute;left:-28px;"></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;margin-bottom:4px;">Scope</div><div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;line-height:1.6;">One co-branded cohort, or one engagement — shaped to your context</div></div>
+      </div>
+      <div style="display:flex;gap:20px;align-items:flex-start;margin-bottom:24px;position:relative;">
+        <div style="width:16px;height:16px;border-radius:50%;background:#25B5C0;flex-shrink:0;margin-top:2px;position:absolute;left:-28px;"></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;margin-bottom:4px;">Run</div><div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;line-height:1.6;">Directors complete the scenario assessment; results are human-interpreted</div></div>
+      </div>
+      <div style="display:flex;gap:20px;align-items:flex-start;margin-bottom:24px;position:relative;">
+        <div style="width:16px;height:16px;border-radius:50%;background:#25B5C0;flex-shrink:0;margin-top:2px;position:absolute;left:-28px;"></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;margin-bottom:4px;">Readout</div><div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;line-height:1.6;">A board-level heatmap + individual development plans, presented together</div></div>
+      </div>
+      <div style="display:flex;gap:20px;align-items:flex-start;position:relative;">
+        <div style="width:16px;height:16px;border-radius:50%;background:#12397C;flex-shrink:0;margin-top:2px;position:absolute;left:-28px;"></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:#12397C;margin-bottom:4px;">Next</div><div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;line-height:1.6;">Agree the partnership model — institute licence, search embed, or board licence</div></div>
+      </div>
+    </div>
+    <div style="padding:12px 18px;background:#E9F1F4;border-left:3px solid #25B5C0;margin-top:20px;">
+      <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:13px;color:#243340;margin:0;">Small, concrete, and reputation-safe — designed to prove value before anything scales.</p>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">13 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 14 TIMING -->
+  <section data-screen-label="14 Timing" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:44px 80px 60px;box-sizing:border-box;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">The timing</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:34px;font-weight:600;color:#12397C;margin:0 0 28px;line-height:1.1;">The category is forming — claim a credible position.</h2>
+    <div style="display:flex;flex-direction:column;gap:16px;flex:1;justify-content:center;">
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#12397C;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">Director AI-governance is becoming a named category: major institutes and search firms are beginning to build offers around it.</p>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#12397C;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">The partners who move first — with a research-grounded, claim-disciplined instrument — set the standard others answer to.</p>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#FFFFFF;border:1px solid #D0DEE4;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#12397C;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">BoardAcumen is ready to run today, not a concept: live platform, calibrated items, published rubrics.</p>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:18px 20px;background:#E9F1F4;border:1px solid #25B5C0;border-radius:10px;">
+        <div style="width:4px;flex-shrink:0;align-self:stretch;background:#25B5C0;border-radius:2px;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;font-style:italic;">First-mover, done credibly, is a durable position in a market that rewards trust.</p>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:18px;left:80px;right:80px;display:flex;justify-content:space-between;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">BoardAcumen — Partner Brief</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;letter-spacing:0.06em;">14 / 15 · CONFIDENTIAL</span>
+    </div>
+  </section>
+
+
+  <!-- 15 CLOSE -->
+  <section data-screen-label="15 Close" style="position:relative;width:100%;height:100%;background:#0C244A;display:flex;flex-direction:column;justify-content:center;padding:0 80px;box-sizing:border-box;overflow:hidden;text-align:center;align-items:center;">
+    <div style="position:absolute;top:-80px;left:-80px;width:400px;height:400px;border-radius:50%;background:rgba(37,181,192,0.07);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:-60px;right:-60px;width:300px;height:300px;border-radius:50%;background:rgba(78,210,224,0.09);pointer-events:none;"></div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#4ED2E0;margin-bottom:20px;">Let's begin</div>
+    <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:500;font-style:italic;color:#FFFFFF;margin:0 0 28px;line-height:1.12;max-width:820px;">Let's find 30 minutes to shape a single co-branded pilot — and see how directors actually reason, together.</h2>
+    <div style="width:48px;height:2px;background:#25B5C0;margin:0 auto 28px;"></div>
+    <div style="display:flex;gap:48px;justify-content:center;">
+      <div><div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#FFFFFF;">Dr. Andiara Petterle</div><div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#4B5B69;margin-top:4px;">Founder</div></div>
+      <div style="width:1px;background:#243340;"></div>
+      <div><div style="font-family:'Source Sans 3',sans-serif;font-size:15px;font-weight:700;color:#FFFFFF;">Michael Hathorn</div><div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#4B5B69;margin-top:4px;">Co-founder</div></div>
+    </div>
+    <div style="position:absolute;bottom:32px;left:80px;right:80px;border-top:1px solid #243340;padding-top:14px;display:flex;justify-content:space-between;align-items:center;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:20px;opacity:0.65;" />
+      <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:11px;color:#4B5B69;margin:0;max-width:680px;">A directional, evidence-based development signal — interpreted by a qualified human, version-pinned. Never an automated verdict on a person.</p>
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:720}}"></script>
+</body>
+</html>

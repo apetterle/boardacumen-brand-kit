@@ -1,0 +1,39 @@
+/* BoardAcumen — Typography tokens
+   High typographic contrast: a refined serif display against a quiet sans body,
+   with an editorial mono for labels, stats and metadata.
+   Scale ratio 1.333 (perfect fourth), 1rem base. */
+:root {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", monospace;
+
+  /* Type scale — 1.333 ratio */
+  --text-xs: 0.563rem;   /*  9px  */
+  --text-sm: 0.75rem;    /* 12px  */
+  --text-base: 1rem;     /* 16px  */
+  --text-md: 1.333rem;   /* 21px  */
+  --text-lg: 1.777rem;   /* 28px  */
+  --text-xl: 2.369rem;   /* 38px  */
+  --text-2xl: 3.157rem;  /* 51px  */
+  --text-3xl: 4.209rem;  /* 67px  */
+  --text-4xl: 5.61rem;   /* 90px  */
+  --text-display: 7.478rem; /* 120px — reserve for hero moments */
+
+  /* Weights */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Line heights */
+  --leading-tight: 1.08;     /* display headlines */
+  --leading-snug: 1.25;      /* section headers */
+  --leading-normal: 1.55;    /* body copy */
+  --leading-relaxed: 1.72;   /* editorial long-form */
+
+  /* Letter spacing */
+  --tracking-tight: -0.02em; /* large serif display */
+  --tracking-normal: 0;
+  --tracking-wide: 0.06em;
+  --tracking-caps: 0.14em;   /* eyebrow / mono small-caps labels */
+}

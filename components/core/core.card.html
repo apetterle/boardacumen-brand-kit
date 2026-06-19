@@ -1,0 +1,79 @@
+<!-- @dsCard group="Components" viewport="700x520" name="Core" subtitle="Button · Badge · Card · Stat · Avatar · Kicker" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; padding: 28px; background: var(--surface-page); font-family: var(--font-body); }
+  .group { margin-bottom: 26px; }
+  .glabel { font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text-faint); margin-bottom: 12px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../_ds_bundle.js"></script>
+<script type="text/babel">
+  const { Button, Badge, Card, Stat, Avatar, Kicker } = window.BoardAcumenDesignSystem_8e8e82;
+
+  function Demo() {
+    return (
+      <div>
+        <div className="group">
+          <div className="glabel">Buttons</div>
+          <div className="row">
+            <Button variant="primary">Schedule review</Button>
+            <Button variant="secondary">Explore the system</Button>
+            <Button variant="ghost">Cancel</Button>
+            <Button variant="primary" size="sm">Small</Button>
+            <Button variant="primary" disabled>Disabled</Button>
+          </div>
+        </div>
+
+        <div className="group">
+          <div className="glabel">Badges</div>
+          <div className="row">
+            <Badge tone="accent">Signal</Badge>
+            <Badge tone="navy">Tier 2</Badge>
+            <Badge tone="success" variant="solid">Ready</Badge>
+            <Badge tone="warning">Developing</Badge>
+            <Badge tone="neutral" variant="outline">Draft</Badge>
+          </div>
+        </div>
+
+        <div className="group">
+          <div className="glabel">Avatars &amp; Kicker</div>
+          <div className="row">
+            <Avatar name="Andiara Petterle" tone="navy" />
+            <Avatar name="Board Chair" tone="field" />
+            <Avatar name="Lead Advisor" tone="soft" />
+            <Avatar name="AC" tone="accent" />
+            <Kicker rule>Judgment clarity</Kicker>
+          </div>
+        </div>
+
+        <div className="group">
+          <div className="glabel">Cards &amp; Stat</div>
+          <div className="cards">
+            <Card variant="raised" accentBar>
+              <Kicker>Refined evidence</Kicker>
+              <h3 style={{ margin: "10px 0 6px", fontSize: 22 }}>Present intelligence the board will respect.</h3>
+              <p style={{ margin: 0, color: "var(--text-muted)", fontSize: 14 }}>Turn observations into materials with composure.</p>
+            </Card>
+            <Card variant="inverse">
+              <Stat figure="+10.9" unit="pp" label="ROE uplift with board digital fluency" source="MIT · 2023" onDark />
+            </Card>
+          </div>
+        </div>
+      </div>
+    );
+  }
+  ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+</script>
+</body>
+</html>

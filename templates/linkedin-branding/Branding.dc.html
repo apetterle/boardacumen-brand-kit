@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="LinkedIn Branding Assets" description="Company page banner (1128×191), newsletter header (1200×300), profile cover (1584×396) — all in-brand." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>body,html{margin:0;padding:0;background:#111;}</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="../deck/deck-stage.js" width="1584" height="500" hint-size="100%,100vh">
+
+  <!-- ══════════════════════════════════════
+       ASSET 1 — COMPANY PAGE BANNER (1128×191)
+       Shown centered in 1584×500 canvas
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Company Banner 1128×191" style="width:100%;height:100%;background:#1a1a2e;display:flex;align-items:center;justify-content:center;box-sizing:border-box;">
+    <div style="width:1128px;height:191px;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);display:flex;align-items:center;justify-content:space-between;padding:0 56px;box-sizing:border-box;position:relative;overflow:hidden;flex-shrink:0;">
+      <!-- Decorative circles -->
+      <div style="position:absolute;top:-60px;right:160px;width:240px;height:240px;border-radius:50%;background:rgba(37,181,192,0.1);pointer-events:none;"></div>
+      <div style="position:absolute;bottom:-40px;right:-40px;width:160px;height:160px;border-radius:50%;background:rgba(78,210,224,0.12);pointer-events:none;"></div>
+      <!-- Left: logo + tagline -->
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:32px;" />
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.14em;color:#4ED2E0;text-transform:uppercase;">Board intelligence with discernment</div>
+      </div>
+      <!-- Right: descriptor -->
+      <div style="text-align:right;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-style:italic;color:#FFFFFF;line-height:1.2;">Digital &amp; AI governance</div>
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-style:italic;color:rgba(255,255,255,0.55);line-height:1.2;">assessed with discernment.</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       ASSET 2 — NEWSLETTER HEADER (1200×300)
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Newsletter Header 1200×300" style="width:100%;height:100%;background:#1a1a2e;display:flex;align-items:center;justify-content:center;box-sizing:border-box;">
+    <div style="width:1200px;height:300px;background:#FFFFFF;display:flex;flex-direction:column;box-sizing:border-box;overflow:hidden;flex-shrink:0;">
+      <!-- Top navy stripe -->
+      <div style="height:6px;background:linear-gradient(90deg,#12397C 0%,#25B5C0 100%);flex-shrink:0;"></div>
+      <!-- Main area -->
+      <div style="flex:1;display:flex;align-items:center;padding:0 56px;gap:40px;">
+        <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:36px;flex-shrink:0;" />
+        <div style="width:1px;height:56px;background:#D0DEE4;flex-shrink:0;"></div>
+        <div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Board Intelligence · Issue 12 · June 2026</div>
+          <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:500;font-style:italic;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0;">The Governance Quarterly</h1>
+        </div>
+        <div style="flex:1;"></div>
+        <div style="text-align:right;flex-shrink:0;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#A1B3BE;text-transform:uppercase;">Digital &amp; AI governance</div>
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:#A1B3BE;text-transform:uppercase;">for board directors</div>
+        </div>
+      </div>
+      <!-- Bottom rule with teal accent -->
+      <div style="height:1px;background:#E9F1F4;flex-shrink:0;position:relative;">
+        <div style="position:absolute;left:0;top:0;width:120px;height:1px;background:#25B5C0;"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════
+       ASSET 3 — PROFILE COVER / BACKGROUND (1584×396)
+  ══════════════════════════════════════ -->
+  <section data-screen-label="Profile Cover 1584×396" style="width:100%;height:100%;background:#111;display:flex;align-items:center;justify-content:center;box-sizing:border-box;">
+    <div style="width:1584px;height:396px;background:linear-gradient(148deg,#16335F 0%,#0B1B32 60%,#091525 100%);display:flex;align-items:center;padding:0 80px;box-sizing:border-box;position:relative;overflow:hidden;flex-shrink:0;">
+      <!-- Decorative circles -->
+      <div style="position:absolute;top:-100px;right:200px;width:500px;height:500px;border-radius:50%;background:rgba(37,181,192,0.08);pointer-events:none;"></div>
+      <div style="position:absolute;top:40px;right:80px;width:200px;height:200px;border-radius:50%;background:rgba(78,210,224,0.12);pointer-events:none;"></div>
+      <div style="position:absolute;bottom:-100px;right:-100px;width:360px;height:360px;border-radius:50%;background:rgba(37,181,192,0.06);pointer-events:none;"></div>
+      <!-- Thin top rule -->
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#12397C 0%,#25B5C0 50%,transparent 100%);"></div>
+      <!-- Content -->
+      <div style="display:flex;flex-direction:column;gap:16px;max-width:700px;position:relative;">
+        <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:36px;margin-bottom:4px;" />
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:500;font-style:italic;line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0;">Board intelligence<br />with discernment.</h2>
+        <div style="width:56px;height:2px;background:#25B5C0;"></div>
+        <p style="font-family:'Source Sans 3',sans-serif;font-size:18px;color:rgba(255,255,255,0.6);margin:0;line-height:1.5;">An evidence-based read on digital and AI governance readiness — directional, human-interpreted, never a verdict.</p>
+      </div>
+      <!-- Right: domain dots -->
+      <div style="flex:1;display:flex;justify-content:flex-end;align-items:center;gap:24px;padding-right:40px;position:relative;">
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:6px;height:6px;border-radius:50%;background:#25B5C0;"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;color:rgba(255,255,255,0.5);">Digital strategy</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:6px;height:6px;border-radius:50%;background:#25B5C0;"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;color:rgba(255,255,255,0.5);">Data governance</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:6px;height:6px;border-radius:50%;background:#25B5C0;"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;color:rgba(255,255,255,0.5);">AI oversight</span></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:6px;height:6px;border-radius:50%;background:#4ED2E0;"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;color:rgba(255,255,255,0.5);">Cyber posture</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:6px;height:6px;border-radius:50%;background:#4ED2E0;"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;color:rgba(255,255,255,0.5);">Transformation</span></div>
+          <div style="display:flex;align-items:center;gap:10px;"><div style="width:6px;height:6px;border-radius:50%;background:#4ED2E0;"></div><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.08em;color:rgba(255,255,255,0.5);">Talent &amp; culture</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1584,&quot;height&quot;:500}}"></script>
+</body>
+</html>

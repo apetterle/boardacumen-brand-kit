@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Data Room Dashboard" description="Exit-readiness standing data room. 3 slides: Cover, Key Metrics dashboard, Pipeline tracker. Update numbers directly." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>body,html{margin:0;padding:0;background:#111;}</style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="../deck/deck-stage.js" width="1280" height="720" hint-size="100%,100vh">
+
+  <!-- SLIDE 1 — COVER -->
+  <section data-screen-label="Cover" style="position:relative;width:100%;height:100%;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);display:flex;flex-direction:column;justify-content:center;padding:0 88px;box-sizing:border-box;overflow:hidden;">
+    <div style="position:absolute;top:-80px;right:-80px;width:480px;height:480px;border-radius:50%;background:rgba(37,181,192,0.08);pointer-events:none;"></div>
+    <div style="position:absolute;bottom:60px;right:80px;width:180px;height:180px;border-radius:50%;background:rgba(78,210,224,0.1);pointer-events:none;"></div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#4ED2E0;margin-bottom:16px;">Standing Data Room · Confidential · Updated June 2026</div>
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;font-weight:600;color:#FFFFFF;margin:0 0 12px;line-height:1.05;letter-spacing:-0.02em;">BoardAcumen</h1>
+    <p style="font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:26px;color:#25B5C0;margin:0 0 32px;">Exit-readiness overview · Q2 2026</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.1);border-radius:12px;overflow:hidden;max-width:760px;">
+      <div style="background:rgba(255,255,255,0.04);padding:16px 20px;text-align:center;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:600;color:#FFFFFF;line-height:1;">—</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#4ED2E0;margin-top:4px;">ADP institutes</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);padding:16px 20px;text-align:center;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:600;color:#FFFFFF;line-height:1;">—</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#4ED2E0;margin-top:4px;">Directors assessed</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);padding:16px 20px;text-align:center;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:600;color:#FFFFFF;line-height:1;">—</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#4ED2E0;margin-top:4px;">Regulator refs</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);padding:16px 20px;text-align:center;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:600;color:#FFFFFF;line-height:1;">—</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#4ED2E0;margin-top:4px;">ARR (run-rate)</div>
+      </div>
+    </div>
+    <div style="position:absolute;bottom:36px;left:88px;right:88px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,0.1);padding-top:16px;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:22px;opacity:0.7;" />
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#4B5B69;">Dr. Andiara Petterle · Michael Hathorn · hello@boardacumen.com</span>
+    </div>
+  </section>
+
+
+  <!-- SLIDE 2 — KEY METRICS -->
+  <section data-screen-label="Key Metrics" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:40px 64px 52px;box-sizing:border-box;">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;margin-bottom:4px;">Exit-readiness metrics</div>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;color:#12397C;margin:0;">The four value-driving metrics — tracked from day one.</h2>
+      </div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;text-align:right;">Q2 2026 · Updated monthly</div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;flex:1;">
+
+      <!-- Metric 1: ARR + NRR -->
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px;border-left:4px solid #12397C;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">01 · Recurring IP-led ARR</div>
+        <div style="display:flex;gap:24px;align-items:flex-end;margin-bottom:12px;">
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#12397C;line-height:1;">—</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">ARR run-rate</div></div>
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#25B5C0;line-height:1;">—</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">NRR</div></div>
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#267C73;line-height:1;">—</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">Growth YoY</div></div>
+        </div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#71838F;line-height:1.5;">Target: &gt;40% growth; NRR &gt;110% via institute → board → enterprise → national ladder. ~$8–15M recurring run-rate by year 3.</div>
+      </div>
+
+      <!-- Metric 2: Dataset -->
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px;border-left:4px solid #25B5C0;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">02 · Benchmark dataset scale</div>
+        <div style="display:flex;gap:24px;align-items:flex-end;margin-bottom:12px;">
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#12397C;line-height:1;">—</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">Assessments</div></div>
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#12397C;line-height:1;">—</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">Distinct boards</div></div>
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#12397C;line-height:1;">—</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">Geographies</div></div>
+        </div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#71838F;line-height:1.5;">Consented, de-identified, governance-grade. Gulf/Asia/Brazil depth + exclusivity justify the 30–50% premium on exit.</div>
+      </div>
+
+      <!-- Metric 3: Logos -->
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px;border-left:4px solid #0C244A;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:12px;">03 · Marquee logos on multi-year contracts</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;">
+          <div style="background:#F0F5F8;border:1px solid #D0DEE4;border-radius:6px;padding:8px 10px;text-align:center;"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#71838F;">IBGC</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;margin-top:2px;">Pilot</div></div>
+          <div style="background:#F0F5F8;border:1px solid #D0DEE4;border-radius:6px;padding:8px 10px;text-align:center;"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#71838F;">GCC BDI</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;margin-top:2px;">Pilot</div></div>
+          <div style="background:#F0F5F8;border:1px solid #D0DEE4;border-radius:6px;padding:8px 10px;text-align:center;"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#71838F;">St. Gallen</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;margin-top:2px;">Pilot</div></div>
+          <div style="background:#F0F5F8;border:1px solid #D0DEE4;border-radius:6px;padding:8px 10px;text-align:center;"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;">Regulator</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#D0DEE4;margin-top:2px;">TBC</div></div>
+          <div style="background:#F0F5F8;border:1px solid #D0DEE4;border-radius:6px;padding:8px 10px;text-align:center;"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;">D&amp;O Insurer</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#D0DEE4;margin-top:2px;">TBC</div></div>
+          <div style="background:#F0F5F8;border:1px solid #D0DEE4;border-radius:6px;padding:8px 10px;text-align:center;"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;">Search firm</div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#D0DEE4;margin-top:2px;">TBC</div></div>
+        </div>
+      </div>
+
+      <!-- Metric 4: Margin + Concentration -->
+      <div style="background:#FFFFFF;border:1px solid #D0DEE4;border-radius:12px;padding:24px;border-left:4px solid #267C73;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">04 · Gross margin + concentration</div>
+        <div style="display:flex;gap:24px;align-items:flex-end;margin-bottom:12px;">
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#267C73;line-height:1;">—</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">Gross margin</div></div>
+          <div><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:48px;font-weight:600;color:#12397C;line-height:1;">—%</div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#A1B3BE;margin-top:2px;">Partner-sourced ARR</div></div>
+        </div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#71838F;line-height:1.5;">Target: ≥40% GM; ≥50% partner-sourced new ARR by 2029. Flag if top 5 clients &gt;60% of ARR (concentration risk).</div>
+      </div>
+    </div>
+
+    <div style="position:absolute;bottom:18px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:18px;opacity:0.5;" />
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;">02 / 03 · Standing Data Room · Confidential</span>
+    </div>
+  </section>
+
+
+  <!-- SLIDE 3 — PIPELINE TRACKER -->
+  <section data-screen-label="Pipeline" style="position:relative;width:100%;height:100%;background:#F8FBFD;display:flex;flex-direction:column;padding:40px 64px 52px;box-sizing:border-box;">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;margin-bottom:4px;">90-day pipeline</div>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;color:#12397C;margin:0;">Named pipeline — the five lighthouse pilots.</h2>
+      </div>
+    </div>
+
+    <div style="border:1px solid #D0DEE4;border-radius:12px;overflow:hidden;margin-bottom:16px;">
+      <table style="font-family:'Source Sans 3',sans-serif;font-size:12px;width:100%;">
+        <thead>
+          <tr style="background:#12397C;">
+            <th style="color:#FFFFFF;font-weight:600;font-size:11px;text-align:left;padding:9px 14px;width:160px;">Partner</th>
+            <th style="color:#FFFFFF;font-weight:600;font-size:11px;text-align:left;padding:9px 12px;width:120px;">Engine</th>
+            <th style="color:#FFFFFF;font-weight:600;font-size:11px;text-align:left;padding:9px 12px;width:120px;">Region</th>
+            <th style="color:#FFFFFF;font-weight:600;font-size:11px;text-align:left;padding:9px 12px;width:140px;">Stage</th>
+            <th style="color:#FFFFFF;font-weight:600;font-size:11px;text-align:left;padding:9px 12px;width:120px;">Target close</th>
+            <th style="color:#FFFFFF;font-weight:600;font-size:11px;text-align:left;padding:9px 12px;">DM / owner</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background:#FFFFFF;border-bottom:1px solid #E9F1F4;">
+            <td style="padding:10px 14px;font-weight:700;color:#12397C;">IBGC</td>
+            <td style="padding:10px 12px;color:#243340;">Institutional (ADP)</td>
+            <td style="padding:10px 12px;color:#243340;">Brazil</td>
+            <td style="padding:10px 12px;"><span style="background:#D1FAE5;color:#267C73;font-family:'IBM Plex Mono',monospace;font-size:10px;padding:3px 8px;border-radius:4px;font-weight:600;">Warm intro</span></td>
+            <td style="padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#243340;">Q4 2026</td>
+            <td style="padding:10px 12px;font-size:12px;color:#4B5B69;">Petterle (faculty)</td>
+          </tr>
+          <tr style="background:#F8FBFD;border-bottom:1px solid #E9F1F4;">
+            <td style="padding:10px 14px;font-weight:700;color:#12397C;">GCC BDI</td>
+            <td style="padding:10px 12px;color:#243340;">Institutional (ADP)</td>
+            <td style="padding:10px 12px;color:#243340;">Gulf / Dubai</td>
+            <td style="padding:10px 12px;"><span style="background:#FEF9C3;color:#D89A2E;font-family:'IBM Plex Mono',monospace;font-size:10px;padding:3px 8px;border-radius:4px;font-weight:600;">In conversation</span></td>
+            <td style="padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#243340;">Q4 2026</td>
+            <td style="padding:10px 12px;font-size:12px;color:#4B5B69;">Hathorn</td>
+          </tr>
+          <tr style="background:#FFFFFF;border-bottom:1px solid #E9F1F4;">
+            <td style="padding:10px 14px;font-weight:700;color:#12397C;">St. Gallen ICCG</td>
+            <td style="padding:10px 12px;color:#243340;">Institutional (ADP)</td>
+            <td style="padding:10px 12px;color:#243340;">Europe</td>
+            <td style="padding:10px 12px;"><span style="background:#F0F5F8;color:#71838F;font-family:'IBM Plex Mono',monospace;font-size:10px;padding:3px 8px;border-radius:4px;font-weight:600;">Outreach</span></td>
+            <td style="padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#243340;">Q4 2026</td>
+            <td style="padding:10px 12px;font-size:12px;color:#4B5B69;">Petterle</td>
+          </tr>
+          <tr style="background:#F8FBFD;border-bottom:1px solid #E9F1F4;">
+            <td style="padding:10px 14px;font-weight:700;color:#A1B3BE;">Regulator TBC</td>
+            <td style="padding:10px 12px;color:#A1B3BE;">Exchange / regulator</td>
+            <td style="padding:10px 12px;color:#A1B3BE;">Asia / Gulf</td>
+            <td style="padding:10px 12px;"><span style="background:#F0F5F8;color:#A1B3BE;font-family:'IBM Plex Mono',monospace;font-size:10px;padding:3px 8px;border-radius:4px;">To identify</span></td>
+            <td style="padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;">Q4 2026</td>
+            <td style="padding:10px 12px;font-size:12px;color:#A1B3BE;">Both</td>
+          </tr>
+          <tr style="background:#FFFFFF;">
+            <td style="padding:10px 14px;font-weight:700;color:#A1B3BE;">D&amp;O Insurer TBC</td>
+            <td style="padding:10px 12px;color:#A1B3BE;">Industry subsidizer</td>
+            <td style="padding:10px 12px;color:#A1B3BE;">Gulf / Brazil</td>
+            <td style="padding:10px 12px;"><span style="background:#F0F5F8;color:#A1B3BE;font-family:'IBM Plex Mono',monospace;font-size:10px;padding:3px 8px;border-radius:4px;">To identify</span></td>
+            <td style="padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;">Q4 2026</td>
+            <td style="padding:10px 12px;font-size:12px;color:#A1B3BE;">Hathorn</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="padding:12px 16px;background:#FEF9F0;border:1px solid #F8EEDA;border-left:3px solid #D89A2E;border-radius:0 8px 8px 0;">
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:12px;color:#243340;margin:0;"><strong>Gate:</strong> 2028 revenue must be in named pipeline by H1 2027. Highest-leverage single action: open Heidrick relationship via GCC BDI bridge (DM: Maliha Jilani, Partner-in-Charge MENA).</p>
+    </div>
+
+    <div style="position:absolute;bottom:18px;left:64px;right:64px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #D0DEE4;padding-top:10px;">
+      <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:18px;opacity:0.5;" />
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;">03 / 03 · Standing Data Room · Confidential</span>
+    </div>
+  </section>
+
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:720}}"></script>
+</body>
+</html>

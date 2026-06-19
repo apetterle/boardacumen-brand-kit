@@ -1,0 +1,32 @@
+<!-- @dsCard group="Spacing" viewport="700x160" name="Radius & elevation" subtitle="Tight buttons, generous cards, soft navy shadows" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; padding: 24px; background: var(--surface-page); display: flex; gap: 34px; align-items: center; }
+  .lbl { font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-top: 10px; text-align: center; }
+  .group { display: flex; gap: 16px; }
+  .box { width: 56px; height: 56px; background: #fff; border: 1px solid var(--border-default); }
+  .ev { width: 64px; height: 56px; background: #fff; border-radius: var(--radius-md); }
+  .divider { width: 1px; align-self: stretch; background: var(--border-default); }
+  .col { text-align: center; }
+</style>
+</head>
+<body>
+  <div class="group">
+    <div class="col"><div class="box" style="border-radius:var(--radius-sm)"></div><div class="lbl">sm · 4</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-button)"></div><div class="lbl">btn · 10</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-lg)"></div><div class="lbl">lg · 18</div></div>
+    <div class="col"><div class="box" style="border-radius:var(--radius-card)"></div><div class="lbl">card · 24</div></div>
+  </div>
+  <div class="divider"></div>
+  <div class="group">
+    <div class="col"><div class="ev" style="box-shadow:var(--shadow-sm)"></div><div class="lbl">sm</div></div>
+    <div class="col"><div class="ev" style="box-shadow:var(--shadow-md)"></div><div class="lbl">md</div></div>
+    <div class="col"><div class="ev" style="box-shadow:var(--shadow-lg)"></div><div class="lbl">lg</div></div>
+    <div class="col"><div class="ev" style="box-shadow:var(--shadow-xl)"></div><div class="lbl">xl</div></div>
+  </div>
+</body>
+</html>

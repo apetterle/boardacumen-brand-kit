@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="NIST + ISO 42001 Crosswalk" description="BoardAcumen 6 competencies mapped to NIST AI RMF and ISO/IEC 42001. Highest-trust, lowest-cost credibility document. Print to PDF or share." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>
+    body,html{margin:0;padding:0;background:#E8EDF2;font-family:'Source Sans 3',sans-serif;}
+    @media print{
+      body{background:#fff;}
+      .page-wrap{box-shadow:none!important;margin:0!important;}
+      .no-print{display:none!important;}
+      .pb{page-break-after:always;break-after:page;}
+      @page{size:A4 landscape;margin:12mm 14mm;}
+    }
+    @media screen{
+      .page-wrap{max-width:1050px;margin:32px auto;background:#fff;box-shadow:0 2px 24px rgba(17,35,56,0.12);}
+    }
+    table{border-collapse:collapse;width:100%;}
+    td,th{padding:0;}
+  </style>
+</helmet>
+
+<!-- Print button -->
+<div class="no-print" style="position:fixed;top:16px;right:16px;z-index:999;">
+  <button onclick="window.print()" style="background:#12397C;color:#fff;border:none;border-radius:8px;padding:10px 18px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;cursor:pointer;text-transform:uppercase;">Print / Save PDF</button>
+</div>
+
+<!-- PAGE 1 — OVERVIEW + TABLE -->
+<div class="page-wrap pb" style="padding:48px 56px;box-sizing:border-box;position:relative;">
+
+  <!-- Header -->
+  <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:28px;padding-bottom:20px;border-bottom:2px solid #12397C;">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:#25B5C0;margin-bottom:6px;">Standards Crosswalk · v1.0 · June 2026</div>
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:600;color:#12397C;margin:0;line-height:1.1;">BoardAcumen Six Competencies</h1>
+      <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:400;font-style:italic;color:#4B5B69;margin:4px 0 0;">Mapped to NIST AI RMF and ISO/IEC 42001</h2>
+    </div>
+    <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:28px;opacity:0.7;margin-top:4px;" />
+  </div>
+
+  <!-- Intro -->
+  <p style="font-family:'Source Sans 3',sans-serif;font-size:13.5px;color:#243340;line-height:1.65;margin:0 0 24px;max-width:860px;">BoardAcumen assesses director reasoning across six digital and AI governance competencies. Each competency is mapped below to the corresponding functions and clauses of the <strong>NIST AI RMF (Govern / Map / Measure / Manage)</strong> and <strong>ISO/IEC 42001:2023</strong>, confirming that the assessment framework is grounded in the governance standards boards and regulators already work within. The instrument produces a directional development signal — human-interpreted, version-pinned — never a compliance certificate or automated verdict.</p>
+
+  <!-- Crosswalk table -->
+  <table style="font-family:'Source Sans 3',sans-serif;font-size:12px;border:1px solid #D0DEE4;border-radius:8px;overflow:hidden;">
+    <thead>
+      <tr>
+        <th style="background:#12397C;color:#fff;font-weight:700;font-size:11px;text-align:left;padding:10px 14px;width:180px;">Competency</th>
+        <th style="background:#12397C;color:#fff;font-weight:700;font-size:11px;text-align:left;padding:10px 12px;width:240px;">BoardAcumen focus</th>
+        <th style="background:#12397C;color:#fff;font-weight:700;font-size:11px;text-align:left;padding:10px 12px;width:220px;">NIST AI RMF mapping</th>
+        <th style="background:#12397C;color:#fff;font-weight:700;font-size:11px;text-align:left;padding:10px 12px;">ISO/IEC 42001 mapping</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding:11px 14px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:700;color:#12397C;">Digital strategy &amp; leadership</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:#25B5C0;margin-top:3px;">Competency 01</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;color:#243340;">How a director governs digital business models, challenges transformation KPIs, and exercises fiduciary oversight of technology strategy.</td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">GOVERN (GV)</div><div style="color:#4B5B69;font-size:11px;">GV.1 (Policies); GV.2 (Accountability); GV.6 (Policies and procedures)</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">Clause 5 — Leadership</div><div style="color:#4B5B69;font-size:11px;">5.1 Leadership and commitment; 5.2 AI policy; 5.3 Organizational roles</div></td>
+      </tr>
+      <tr>
+        <td style="padding:11px 14px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;"><div style="font-weight:700;color:#12397C;">Cybersecurity &amp; data governance</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:#25B5C0;margin-top:3px;">Competency 02</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;color:#243340;">Board-level oversight of cyber risk, data privacy, regulatory compliance, and resilience as a standing agenda item.</td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">GOVERN + MAP (GV + MP)</div><div style="color:#4B5B69;font-size:11px;">GV.4 (Organizational teams); MP.2 (AI risk); MP.5 (AI impact)</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">Clause 6 + Annex A</div><div style="color:#4B5B69;font-size:11px;">6.1 Risk assessment; A.6.2 Data governance; A.10.1 Information security</div></td>
+      </tr>
+      <tr>
+        <td style="padding:11px 14px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:700;color:#12397C;">AI &amp; advanced analytics</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:#25B5C0;margin-top:3px;">Competency 03</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;color:#243340;">AI fundamentals; oversight of AI strategy, model risk, and algorithmic accountability; distinguishing capability from claim.</td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">MAP + MEASURE (MP + MS)</div><div style="color:#4B5B69;font-size:11px;">MP.3 (AI lifecycle); MS.1 (Metrics); MS.2 (AI risk metrics); MS.4 (Bias)</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">Clause 6 + Annex A</div><div style="color:#4B5B69;font-size:11px;">6.1 Risk; A.6.1 AI system lifecycle; A.6.6 AI system operation; A.9 Performance evaluation</div></td>
+      </tr>
+      <tr>
+        <td style="padding:11px 14px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;"><div style="font-weight:700;color:#12397C;">Ethical governance</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:#25B5C0;margin-top:3px;">Competency 04</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;color:#243340;">Algorithmic fairness, transparency, responsible innovation, stakeholder trust, and integrity in digital initiatives.</td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">GOVERN (GV)</div><div style="color:#4B5B69;font-size:11px;">GV.1.1 (AI risk policies); GV.5 (Organizational culture); GV.6.1 (Policies)</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#F8FBFD;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">Clause 4 + Annex A</div><div style="color:#4B5B69;font-size:11px;">4.2 Interested parties; A.6.2.3 Impact assessment; A.8.4 Transparency</div></td>
+      </tr>
+      <tr>
+        <td style="padding:11px 14px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:700;color:#12397C;">Technology foresight</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:#25B5C0;margin-top:3px;">Competency 05</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;color:#243340;">Horizon-scanning for digital risks and opportunities; systemic thinking; market intelligence; disruptive technology assessment.</td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">MAP (MP)</div><div style="color:#4B5B69;font-size:11px;">MP.1 (Context); MP.2.5 (Risk tolerance); MP.4 (Benefits and risks)</div></td>
+        <td style="padding:11px 12px;border-bottom:1px solid #E9F1F4;background:#FFFFFF;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">Clause 4 + Clause 9</div><div style="color:#4B5B69;font-size:11px;">4.1 Context; 4.2 Stakeholders; 9.1 Monitoring; A.6.1.2 Intended purpose</div></td>
+      </tr>
+      <tr>
+        <td style="padding:11px 14px;background:#F8FBFD;vertical-align:top;"><div style="font-weight:700;color:#12397C;">Change management &amp; culture</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:#25B5C0;margin-top:3px;">Competency 06</div></td>
+        <td style="padding:11px 12px;background:#F8FBFD;vertical-align:top;color:#243340;">Organizational adaptability; talent and skill development; culture of learning; director oversight of whether the workforce can absorb approved strategy.</td>
+        <td style="padding:11px 12px;background:#F8FBFD;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">GOVERN + MANAGE (GV + MG)</div><div style="color:#4B5B69;font-size:11px;">GV.3 (Workforce); GV.5 (Culture); MG.3 (Response); MG.4 (Learning)</div></td>
+        <td style="padding:11px 12px;background:#F8FBFD;vertical-align:top;"><div style="font-weight:600;color:#12397C;margin-bottom:3px;">Clause 7 + Clause 10</div><div style="color:#4B5B69;font-size:11px;">7.2 Competence; 7.3 Awareness; 10.1 Nonconformity; 10.2 Continual improvement</div></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Footer -->
+  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-top:20px;padding-top:14px;border-top:1px solid #D0DEE4;">
+    <p style="font-family:'Source Sans 3',sans-serif;font-style:italic;font-size:10.5px;color:#71838F;margin:0;max-width:700px;">BoardAcumen produces a directional, evidence-based development signal — human-interpreted, version-pinned per assessment cycle. This crosswalk does not constitute a compliance certification against NIST AI RMF or ISO/IEC 42001. Available for independent verification on request. Full rubric and competency definitions available at boardacumen.com.</p>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;color:#A1B3BE;text-align:right;flex-shrink:0;margin-left:16px;">Rubric v2.1 · NIST AI RMF 1.0 · ISO/IEC 42001:2023<br />BoardAcumen · June 2026 · Confidential</div>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1050,&quot;height&quot;:840}}"></script>
+</body>
+</html>

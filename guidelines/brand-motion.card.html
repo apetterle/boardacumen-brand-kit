@@ -1,0 +1,31 @@
+<!-- @dsCard group="Brand" viewport="700x170" name="Surfaces & motion" subtitle="Deep gradient field · fine rules · dissolve motion" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; padding: 24px; background: var(--surface-page); display: flex; gap: 20px; }
+  .field { flex: 1.3; border-radius: var(--radius-lg); background: var(--gradient-deep); padding: 20px; display: flex; flex-direction: column; justify-content: space-between; min-height: 110px; box-shadow: var(--shadow-md); }
+  .field .k { font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ba-cyan-bright); }
+  .field .h { font-family: var(--font-display); font-size: 26px; color: #fff; line-height: 1.1; letter-spacing: -0.02em; }
+  .field .h em { color: var(--ba-cyan-bright); }
+  .motion { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+  .track { height: 4px; background: var(--border-default); border-radius: 999px; overflow: hidden; }
+  .fill { height: 100%; width: 62%; background: var(--ba-navy); border-radius: 999px; animation: slide 2.4s var(--ease) infinite; }
+  @keyframes slide { 0%,100% { width: 30%; } 50% { width: 85%; } }
+  .lbl { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); }
+</style>
+</head>
+<body>
+  <div class="field">
+    <div class="k">The deep field</div>
+    <div class="h">See the <em>signal</em><br/>beneath the noise.</div>
+  </div>
+  <div class="motion">
+    <div class="lbl">ease · cubic-bezier(0.2, 0.8, 0.2, 1)</div>
+    <div class="track"><div class="fill"></div></div>
+    <div class="lbl">150 / 250 / 450ms · dissolve &amp; reveal</div>
+  </div>
+</body>
+</html>

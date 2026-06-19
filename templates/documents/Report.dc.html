@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Governance Assessment Report" description="McKinsey-grade, print-ready PDF report. Cover · Executive Summary · Competency Profile · Findings · Roadmap. Edit text inline, then print to PDF." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>
+    body,html{margin:0;padding:0;background:#E8EDF2;font-family:'Source Sans 3',sans-serif;}
+    @media print{
+      body{background:#fff;}
+      .page-wrap{box-shadow:none!important;margin:0!important;}
+      .no-print{display:none!important;}
+      .page-break{page-break-after:always;break-after:page;}
+      @page{size:A4;margin:18mm 16mm 16mm;}
+    }
+    @media screen{
+      .page-wrap{max-width:794px;margin:40px auto;background:#fff;box-shadow:0 2px 32px rgba(17,35,56,0.13);}
+    }
+  </style>
+</helmet>
+
+<!-- Print button (no-print) -->
+<div class="no-print" style="position:fixed;top:20px;right:20px;z-index:999;display:flex;gap:10px;">
+  <button onclick="window.print()" style="background:#12397C;color:#fff;border:none;border-radius:8px;padding:10px 20px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.1em;cursor:pointer;text-transform:uppercase;">Print / Save PDF</button>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     PAGE 1 — COVER
+═══════════════════════════════════════════════ -->
+<div class="page-wrap page-break" style="padding:0;min-height:1123px;position:relative;overflow:hidden;background:linear-gradient(148deg,#16335F 0%,#0B1B32 100%);">
+  <!-- Decorative circles -->
+  <div style="position:absolute;top:-120px;right:-120px;width:600px;height:600px;border-radius:50%;background:rgba(37,181,192,0.08);pointer-events:none;"></div>
+  <div style="position:absolute;top:80px;right:80px;width:240px;height:240px;border-radius:50%;background:rgba(78,210,224,0.1);pointer-events:none;"></div>
+  <!-- Thin top accent rule -->
+  <div style="height:4px;background:linear-gradient(90deg,#25B5C0 0%,#4ED2E0 40%,transparent 100%);position:relative;z-index:1;"></div>
+  <!-- Content -->
+  <div style="padding:72px 72px;display:flex;flex-direction:column;min-height:1080px;position:relative;z-index:1;box-sizing:border-box;">
+    <!-- Logo -->
+    <div style="margin-bottom:80px;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:36px;opacity:0.88;" />
+    </div>
+    <!-- Report type eyebrow -->
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:#4ED2E0;margin-bottom:24px;">Assessment Report · Confidential</div>
+    <!-- Title -->
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:64px;font-weight:500;font-style:italic;line-height:1.1;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 16px;max-width:600px;">Board Digital Competency Assessment</h1>
+    <!-- Subtitle -->
+    <p style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:400;color:rgba(255,255,255,0.6);margin:0 0 44px;line-height:1.4;">Governance Readiness Signal — Developed at board level</p>
+    <!-- Rule -->
+    <div style="width:64px;height:2px;background:#25B5C0;margin-bottom:44px;"></div>
+    <!-- Client block -->
+    <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:28px 32px;display:inline-block;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#4ED2E0;margin-bottom:10px;">Prepared for</div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:22px;font-weight:600;color:#FFFFFF;">Acme Holdings — Audit Committee</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.06em;color:rgba(255,255,255,0.45);margin-top:4px;">Full Board · 5 directors assessed</div>
+    </div>
+    <!-- Spacer to bottom -->
+    <div style="flex:1;"></div>
+    <!-- Bottom metadata row -->
+    <div style="border-top:1px solid rgba(255,255,255,0.12);padding-top:24px;display:flex;justify-content:space-between;align-items:flex-end;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:5px;">Prepared by</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:rgba(255,255,255,0.65);">Dr. Andiara Petterle · BoardAcumen</div>
+      </div>
+      <div style="text-align:right;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:5px;">Date · Rubric</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:rgba(255,255,255,0.65);">June 2026 · v2.1</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     PAGE 2 — EXECUTIVE SUMMARY
+═══════════════════════════════════════════════ -->
+<div class="page-wrap page-break" style="padding:64px 72px;min-height:1123px;box-sizing:border-box;position:relative;">
+  <!-- Page header -->
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;padding-bottom:16px;border-bottom:1px solid #E9F1F4;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;">Executive Summary</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#A1B3BE;">Acme Holdings · Audit Committee · June 2026</div>
+  </div>
+  <!-- Headline -->
+  <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 32px;">Composite readiness score: Developing tier.</h2>
+  <!-- Score + tier row -->
+  <div style="display:flex;gap:1px;background:#D0DEE4;border:1px solid #D0DEE4;border-radius:12px;overflow:hidden;margin-bottom:40px;">
+    <div style="background:#12397C;padding:28px 36px;flex:0 0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.55);margin-bottom:8px;">Composite signal</div>
+      <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;font-weight:500;color:#FFFFFF;line-height:1;letter-spacing:-0.04em;">58<span style="font-size:28px;color:rgba(255,255,255,0.5);margin-left:4px;">/100</span></div>
+    </div>
+    <div style="background:#FFFFFF;padding:28px 32px;flex:1;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#A1B3BE;margin-bottom:8px;">Maturity tier</div>
+      <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:500;color:#12397C;">Developing</div>
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;margin-top:6px;line-height:1.5;">The board engages digital and AI governance questions but has identifiable gaps in depth of challenge, particularly in AI oversight and cyber posture.</div>
+    </div>
+    <div style="background:#F0F5F8;padding:28px 28px;flex:0 0 auto;display:flex;flex-direction:column;justify-content:center;gap:12px;">
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;color:#A1B3BE;text-transform:uppercase;margin-bottom:3px;">Assessed</div><div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">5 directors</div></div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;color:#A1B3BE;text-transform:uppercase;margin-bottom:3px;">Duration</div><div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">45–60 min each</div></div>
+      <div><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;color:#A1B3BE;text-transform:uppercase;margin-bottom:3px;">Rubric</div><div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">v2.1 · June 2026</div></div>
+    </div>
+  </div>
+  <!-- Key findings -->
+  <div style="margin-bottom:36px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;margin-bottom:18px;">Key findings</div>
+    <div style="display:flex;flex-direction:column;gap:14px;">
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:16px 20px;border:1px solid #E9F1F4;border-left:3px solid #12397C;border-radius:0 8px 8px 0;background:#FAFCFD;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:600;color:#12397C;line-height:1;min-width:28px;">1</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;color:#243340;line-height:1.6;"><strong>Digital strategy and cybersecurity oversight are relative strengths</strong> (72 and 69 respectively). The board shows confidence in strategic challenge and understands the importance of resilience as a standing agenda item.</div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:16px 20px;border:1px solid #E9F1F4;border-left:3px solid #A1B3BE;border-radius:0 8px 8px 0;background:#FAFCFD;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:600;color:#A1B3BE;line-height:1;min-width:28px;">2</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;color:#243340;line-height:1.6;"><strong>AI oversight is the most material gap</strong> (41). The board struggles to distinguish capability from claim in AI proposals and has limited grounding in algorithmic accountability and model risk.</div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:16px 20px;border:1px solid #E9F1F4;border-left:3px solid #25B5C0;border-radius:0 8px 8px 0;background:#FAFCFD;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:600;color:#25B5C0;line-height:1;min-width:28px;">3</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:16px;color:#243340;line-height:1.6;"><strong>Capability concentration risk is elevated</strong>: two directors account for the majority of the board's digital fluency. Development should target breadth, not just depth.</div>
+      </div>
+    </div>
+  </div>
+  <!-- Disclaimer -->
+  <div style="background:#F4F8FD;border-radius:8px;padding:16px 20px;margin-top:auto;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#25B5C0;margin-bottom:6px;">Important · Please read</div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#4B5B69;margin:0;line-height:1.6;">This report presents a directional, evidence-based signal derived from structured scenario assessment and self-evaluation data, interpreted by a qualified human advisor against Rubric v2.1. It is not an automated verdict, a ranking, or a recommendation for or against any individual director's appointment or removal. Results are shared with individual directors before board-level aggregation. All data is de-identified at the board-aggregate level.</p>
+  </div>
+  <!-- Page footer -->
+  <div style="position:absolute;bottom:32px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:14px;">
+    <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:18px;opacity:0.5;" />
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.08em;color:#C0CDD6;">2 · Confidential · Acme Holdings Audit Committee</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     PAGE 3 — COMPETENCY PROFILE
+═══════════════════════════════════════════════ -->
+<div class="page-wrap page-break" style="padding:64px 72px;min-height:1123px;box-sizing:border-box;position:relative;">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;padding-bottom:16px;border-bottom:1px solid #E9F1F4;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;">Competency Profile</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#A1B3BE;">Acme Holdings · Audit Committee · June 2026</div>
+  </div>
+  <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 36px;">Six domain scores against the Rubric v2.1 benchmark.</h2>
+  <!-- Competency bars -->
+  <div style="display:flex;flex-direction:column;gap:0;border:1px solid #D0DEE4;border-radius:12px;overflow:hidden;margin-bottom:32px;">
+    <!-- Header row -->
+    <div style="display:grid;grid-template-columns:200px 1fr 60px 120px;gap:0;padding:12px 20px;background:#F0F5F8;border-bottom:1px solid #D0DEE4;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#71838F;">Domain</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#71838F;">Signal</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#71838F;">Score</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#71838F;">Tier</div>
+    </div>
+    <!-- Domain rows -->
+    <div style="display:grid;grid-template-columns:200px 1fr 60px 120px;gap:0;padding:16px 20px;background:#fff;border-bottom:1px solid #F0F5F8;align-items:center;">
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">Digital strategy</div>
+      <div style="padding-right:20px;"><div style="height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:72%;height:100%;background:linear-gradient(90deg,#12397C,#1E60A7);border-radius:999px;"></div></div></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:500;color:#12397C;">72</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#267C73;">Established</div>
+    </div>
+    <div style="display:grid;grid-template-columns:200px 1fr 60px 120px;gap:0;padding:16px 20px;background:#FAFCFD;border-bottom:1px solid #F0F5F8;align-items:center;">
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">Data governance</div>
+      <div style="padding-right:20px;"><div style="height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:63%;height:100%;background:linear-gradient(90deg,#12397C,#1E60A7);border-radius:999px;"></div></div></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:500;color:#12397C;">63</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#D89A2E;">Developing</div>
+    </div>
+    <div style="display:grid;grid-template-columns:200px 1fr 60px 120px;gap:0;padding:16px 20px;background:#fff;border-bottom:1px solid #F0F5F8;align-items:center;">
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#C64E4E;">AI oversight</div>
+      <div style="padding-right:20px;"><div style="height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:41%;height:100%;background:linear-gradient(90deg,#C64E4E,#D97777);border-radius:999px;"></div></div></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:500;color:#C64E4E;">41</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#C64E4E;">Emerging</div>
+    </div>
+    <div style="display:grid;grid-template-columns:200px 1fr 60px 120px;gap:0;padding:16px 20px;background:#FAFCFD;border-bottom:1px solid #F0F5F8;align-items:center;">
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">Cyber posture</div>
+      <div style="padding-right:20px;"><div style="height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:69%;height:100%;background:linear-gradient(90deg,#12397C,#1E60A7);border-radius:999px;"></div></div></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:500;color:#12397C;">69</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#267C73;">Established</div>
+    </div>
+    <div style="display:grid;grid-template-columns:200px 1fr 60px 120px;gap:0;padding:16px 20px;background:#fff;border-bottom:1px solid #F0F5F8;align-items:center;">
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">Transformation</div>
+      <div style="padding-right:20px;"><div style="height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:57%;height:100%;background:linear-gradient(90deg,#12397C,#1E60A7);border-radius:999px;"></div></div></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:500;color:#12397C;">57</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#D89A2E;">Developing</div>
+    </div>
+    <div style="display:grid;grid-template-columns:200px 1fr 60px 120px;gap:0;padding:16px 20px;background:#FAFCFD;align-items:center;">
+      <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:600;color:#243340;">Talent &amp; culture</div>
+      <div style="padding-right:20px;"><div style="height:8px;border-radius:999px;background:#E9F1F4;overflow:hidden;"><div style="width:52%;height:100%;background:linear-gradient(90deg,#12397C,#1E60A7);border-radius:999px;"></div></div></div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:15px;font-weight:500;color:#12397C;">52</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.06em;color:#D89A2E;">Developing</div>
+    </div>
+  </div>
+  <!-- Tier reference -->
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;margin-bottom:36px;">
+    <div style="background:#F0F5F8;border-radius:8px;padding:14px 16px;border-top:3px solid #D0DEE4;"><div style="font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#71838F;margin-bottom:3px;">Emerging</div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;">0 – 45</div></div>
+    <div style="background:#FEF9F0;border-radius:8px;padding:14px 16px;border-top:3px solid #D89A2E;"><div style="font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#D89A2E;margin-bottom:3px;">Developing</div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;">46 – 65</div></div>
+    <div style="background:#F0F8F7;border-radius:8px;padding:14px 16px;border-top:3px solid #267C73;"><div style="font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#267C73;margin-bottom:3px;">Established</div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;">66 – 82</div></div>
+    <div style="background:#F0F5F8;border-radius:8px;padding:14px 16px;border-top:3px solid #25B5C0;"><div style="font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:600;color:#25B5C0;margin-bottom:3px;">Distinguished</div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#A1B3BE;">83 – 100</div></div>
+  </div>
+  <!-- Concentration note -->
+  <div style="background:#FEF3F3;border:1px solid #F6E3E3;border-left:3px solid #C64E4E;border-radius:0 8px 8px 0;padding:16px 20px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:#C64E4E;margin-bottom:6px;">Concentration risk</div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;line-height:1.6;">Two of five directors account for 78% of the board's digital fluency across all six domains. This concentration elevates governance risk in the event of board transition. Development should target the remaining three directors as a priority.</p>
+  </div>
+  <div style="position:absolute;bottom:32px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:14px;">
+    <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:18px;opacity:0.5;" />
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.08em;color:#C0CDD6;">3 · Confidential · Acme Holdings Audit Committee</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     PAGE 4 — DOMAIN FINDINGS
+═══════════════════════════════════════════════ -->
+<div class="page-wrap page-break" style="padding:64px 72px;min-height:1123px;box-sizing:border-box;position:relative;">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;padding-bottom:16px;border-bottom:1px solid #E9F1F4;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;">Domain Findings</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#A1B3BE;">Acme Holdings · Audit Committee · June 2026</div>
+  </div>
+  <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 36px;">Detailed observations — three priority domains.</h2>
+  <!-- Domain 1 -->
+  <div style="margin-bottom:36px;padding-bottom:36px;border-bottom:1px solid #E9F1F4;">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#C64E4E;margin-bottom:6px;">Priority gap · Emerging</div>
+        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:500;color:#101A27;margin:0;">AI Oversight</h3>
+      </div>
+      <div style="background:#FEF3F3;border:1px solid #F6E3E3;border-radius:10px;padding:10px 20px;text-align:center;flex-shrink:0;margin-left:24px;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:500;color:#C64E4E;line-height:1;">41</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#C64E4E;">/100</div>
+      </div>
+    </div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.7;margin:0 0 14px;">The board acknowledges AI as a strategic priority but lacks consistent grounding in the technical and ethical specifics needed to challenge management's AI deployment decisions. Scenario responses reveal a tendency to defer on algorithmic accountability questions, particularly when presented with complex trade-offs between capability and risk.</p>
+    <div style="background:#FEF9F0;border-radius:8px;padding:14px 18px;border-left:3px solid #D89A2E;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:#D89A2E;margin-bottom:5px;">Advisor note</div>
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#243340;margin:0;font-style:italic;line-height:1.6;">"The board's weakest point is not awareness — it is the depth of challenge available when management presents an AI business case. Targeted development on model risk and algorithmic bias would yield the highest composite uplift."</p>
+    </div>
+  </div>
+  <!-- Domain 2 -->
+  <div style="margin-bottom:36px;padding-bottom:36px;border-bottom:1px solid #E9F1F4;">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#D89A2E;margin-bottom:6px;">Development priority · Developing</div>
+        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:500;color:#101A27;margin:0;">Talent &amp; Culture</h3>
+      </div>
+      <div style="background:#FEF9F0;border:1px solid #F8EEDA;border-radius:10px;padding:10px 20px;text-align:center;flex-shrink:0;margin-left:24px;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:500;color:#D89A2E;line-height:1;">52</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#D89A2E;">/100</div>
+      </div>
+    </div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.7;margin:0 0 14px;">The board understands the strategic importance of digital culture but struggles to assess whether the organisation's talent base can absorb the digital transformation strategy it has approved. Responses to change-management scenarios were inconsistent, with stronger performance on adaptiveness framing than on specific talent-gap identification.</p>
+  </div>
+  <!-- Domain 3 (strength) -->
+  <div>
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:14px;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#267C73;margin-bottom:6px;">Strength to maintain · Established</div>
+        <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:500;color:#101A27;margin:0;">Digital Strategy</h3>
+      </div>
+      <div style="background:#F0F8F7;border:1px solid #CBE8E5;border-radius:10px;padding:10px 20px;text-align:center;flex-shrink:0;margin-left:24px;">
+        <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:500;color:#267C73;line-height:1;">72</div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.1em;color:#267C73;">/100</div>
+      </div>
+    </div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:15px;color:#4B5B69;line-height:1.7;margin:0;">The board demonstrates solid grounding in digital business model questions and shows the ability to challenge management on transformation KPIs with specificity. This is a genuine governance strength and should be protected through planned succession to ensure capability continuity.</p>
+  </div>
+  <div style="position:absolute;bottom:32px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:14px;">
+    <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:18px;opacity:0.5;" />
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.08em;color:#C0CDD6;">4 · Confidential · Acme Holdings Audit Committee</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     PAGE 5 — DEVELOPMENT ROADMAP
+═══════════════════════════════════════════════ -->
+<div class="page-wrap" style="padding:64px 72px;min-height:1123px;box-sizing:border-box;position:relative;">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:48px;padding-bottom:16px;border-bottom:1px solid #E9F1F4;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#25B5C0;">Development Roadmap</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#A1B3BE;">Acme Holdings · Audit Committee · June 2026</div>
+  </div>
+  <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;font-weight:500;line-height:1.1;letter-spacing:-0.02em;color:#101A27;margin:0 0 36px;">Three priorities. Six months. A measurable development arc.</h2>
+  <!-- Priority cards -->
+  <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:40px;">
+    <div style="border:1px solid #D0DEE4;border-radius:12px;overflow:hidden;">
+      <div style="background:#12397C;padding:16px 24px;display:flex;align-items:center;gap:16px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.1em;color:#4ED2E0;">Priority 01</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:18px;font-weight:600;color:#FFFFFF;">AI Oversight — Deepen the challenge capability</div>
+        <div style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:rgba(255,255,255,0.4);">Target: 58+ · Q3 2026</div>
+      </div>
+      <div style="padding:16px 24px;display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#FAFCFD;">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.6;">Facilitated deep-dive session: AI model risk, algorithmic accountability, and responsible AI governance principles. All five directors.</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.6;">Targeted reading pack: MIT CISR AI governance brief + sector case study (financial services AI deployment failure). Reviewed at Q3 board offsite.</div>
+      </div>
+    </div>
+    <div style="border:1px solid #D0DEE4;border-radius:12px;overflow:hidden;">
+      <div style="background:#243340;padding:16px 24px;display:flex;align-items:center;gap:16px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.1em;color:#4ED2E0;">Priority 02</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:18px;font-weight:600;color:#FFFFFF;">Concentration risk — Distribute digital capability</div>
+        <div style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:rgba(255,255,255,0.4);">Target: breadth · Q4 2026</div>
+      </div>
+      <div style="padding:16px 24px;display:grid;grid-template-columns:1fr 1fr;gap:12px;background:#FAFCFD;">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.6;">Individualised development plans for Directors C, D, and E targeting their specific competency gaps identified in this assessment.</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.6;">Consider adding one director with Distinguished digital fluency profile at next nomination cycle — succession risk identified in AI Oversight domain.</div>
+      </div>
+    </div>
+    <div style="border:1px solid #D0DEE4;border-radius:12px;overflow:hidden;">
+      <div style="background:#1E4D6B;padding:16px 24px;display:flex;align-items:center;gap:16px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.1em;color:#4ED2E0;">Priority 03</div>
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:18px;font-weight:600;color:#FFFFFF;">Talent oversight — Strengthen the culture challenge</div>
+        <div style="margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.1em;color:rgba(255,255,255,0.4);">Target: 62+ · Q1 2027</div>
+      </div>
+      <div style="padding:16px 24px;background:#FAFCFD;">
+        <div style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;line-height:1.6;">Link digital culture assessment to existing talent review cycle. Add standing agenda item: "Can our workforce absorb the digital strategy we have approved?" — with a management scorecard to support board challenge.</div>
+      </div>
+    </div>
+  </div>
+  <!-- Reassessment -->
+  <div style="background:#F4F8FD;border-radius:12px;padding:28px 32px;margin-bottom:40px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#25B5C0;margin-bottom:8px;">Recommended next step</div>
+      <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:500;color:#101A27;margin:0 0 8px;">Reassessment in 6 months — December 2026</h3>
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:14px;color:#4B5B69;margin:0;line-height:1.6;">Progress against the three development priorities above will be measured against the same rubric (v2.1), enabling a comparable composite score. Target: composite ≥ 68 (Established tier entry).</p>
+    </div>
+    <div style="text-align:center;flex-shrink:0;">
+      <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:52px;font-weight:500;color:#25B5C0;line-height:1;">68+</div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#A1B3BE;">target · Dec 2026</div>
+    </div>
+  </div>
+  <!-- Methodology note -->
+  <div style="border-top:1px solid #E9F1F4;padding-top:24px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#A1B3BE;margin-bottom:10px;">Methodology · Rubric v2.1</div>
+    <p style="font-family:'Source Sans 3',sans-serif;font-size:13px;color:#71838F;margin:0;line-height:1.7;">Scenario-based assessment: directors responded to realistic digital and AI governance dilemmas drawn from the BoardAcumen scenario bank. Each response was evaluated against Rubric v2.1 by a qualified human advisor. Rubric is published and inspectable. Scores are version-pinned and will not change retroactively. This report should be read as a directional development instrument — not as a performance evaluation. Academic foundation: Munsamy Digital Leadership Scale · Abbu Ethical AI Framework · MIT CISR Board Savviness Research · Philip Delphi Study. Rubric available on request from hello@boardacumen.com.</p>
+  </div>
+  <div style="position:absolute;bottom:32px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid #E9F1F4;padding-top:14px;">
+    <img src="../../assets/logo/mono-black.png" alt="BoardAcumen" style="height:18px;opacity:0.5;" />
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.08em;color:#C0CDD6;">5 · Confidential · Acme Holdings Audit Committee</div>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:794,&quot;height&quot;:1123}}"></script>
+</body>
+</html>

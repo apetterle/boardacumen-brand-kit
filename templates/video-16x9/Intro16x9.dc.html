@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- @template name="Video Intro 16:9" description="5-second animated brand intro for 1920×1080 video — dark navy with teal reveal. Use as opening card in HeyGen or any video tool." -->
+<helmet>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./ds-base.js"></script>
+  <style>
+    body,html{margin:0;padding:0;background:#000;}
+    @keyframes ba-bgFade{from{opacity:0}to{opacity:1}}
+    @keyframes ba-logoIn{from{opacity:0;transform:scale(0.92)}to{opacity:0.92;transform:scale(1)}}
+    @keyframes ba-growRule{from{width:0}to{width:64px}}
+    @keyframes ba-slideLeft{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes ba-slideUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes ba-circleIn{from{opacity:0;transform:scale(0.8)}to{opacity:1;transform:scale(1)}}
+    @keyframes ba-tagIn{from{opacity:0}to{opacity:0.55}}
+  </style>
+</helmet>
+
+<x-import component-from-global-scope="deck-stage" from="../deck/deck-stage.js" width="1920" height="1080" hint-size="100%,100vh">
+  <section data-screen-label="Intro 16:9" style="position:relative;width:100%;height:100%;overflow:hidden;background:#000;">
+
+    <!-- Animated background -->
+    <div style="position:absolute;inset:0;background:linear-gradient(148deg,#16335F 0%,#0B1B32 60%,#091525 100%);animation:ba-bgFade 0.8s cubic-bezier(0.2,0.8,0.2,1) 0.1s both;"></div>
+
+    <!-- Decorative circles -->
+    <div style="position:absolute;top:-120px;right:-120px;width:640px;height:640px;border-radius:50%;background:rgba(37,181,192,0.09);animation:ba-circleIn 1.2s ease-out 2.4s both;pointer-events:none;"></div>
+    <div style="position:absolute;top:80px;right:120px;width:280px;height:280px;border-radius:50%;background:rgba(78,210,224,0.13);animation:ba-circleIn 1s ease-out 2.6s both;pointer-events:none;"></div>
+    <div style="position:absolute;bottom:-80px;left:400px;width:360px;height:360px;border-radius:50%;background:rgba(18,57,124,0.18);animation:ba-circleIn 1.2s ease-out 2.8s both;pointer-events:none;"></div>
+
+    <!-- Content block — left-aligned, vertically centered -->
+    <div style="position:absolute;left:160px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:0;max-width:960px;">
+
+      <!-- Eyebrow -->
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:18px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:#4ED2E0;margin-bottom:36px;animation:ba-slideLeft 0.7s cubic-bezier(0.2,0.8,0.2,1) 1.0s both;">Board Intelligence · boardacumen.com</div>
+
+      <!-- Headline -->
+      <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:108px;font-weight:500;font-style:italic;line-height:1.06;letter-spacing:-0.02em;color:#FFFFFF;margin:0 0 0;animation:ba-slideLeft 0.8s cubic-bezier(0.2,0.8,0.2,1) 1.3s both;">Board intelligence<br />with discernment.</h1>
+
+      <!-- Teal rule -->
+      <div style="height:3px;background:linear-gradient(90deg,#25B5C0,#4ED2E0);margin:36px 0;animation:ba-growRule 0.7s cubic-bezier(0.2,0.8,0.2,1) 0.9s both;"></div>
+
+      <!-- Subtitle -->
+      <p style="font-family:'Source Sans 3',sans-serif;font-size:28px;font-weight:400;line-height:1.5;color:rgba(255,255,255,0.65);margin:0;max-width:720px;animation:ba-slideUp 0.8s cubic-bezier(0.2,0.8,0.2,1) 1.8s both;">An evidence-based read on digital and AI governance readiness — directional, human-interpreted, never a verdict.</p>
+    </div>
+
+    <!-- Logo — bottom left -->
+    <div style="position:absolute;bottom:72px;left:160px;animation:ba-logoIn 0.9s cubic-bezier(0.2,0.8,0.2,1) 0.5s both;">
+      <img src="../../assets/logo/mono-white.png" alt="BoardAcumen" style="height:40px;" />
+    </div>
+
+    <!-- Timestamp label (remove before export) -->
+    <div style="position:absolute;bottom:80px;right:160px;font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:0.1em;color:rgba(255,255,255,0.2);animation:ba-tagIn 0.5s ease-out 3.0s both;">5s intro · 1920×1080</div>
+
+  </section>
+</x-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1920,&quot;height&quot;:1080}}"></script>
+</body>
+</html>
